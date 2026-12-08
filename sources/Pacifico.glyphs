@@ -285,7 +285,7 @@ N™Ŋ™O™Ơ™Ø™Œ™P™Þ™Q™R™S™ẞ™T™U™Ư™V™W™X™
 ///N.ss01///Eng.ss01//O//Ơ//Ø///OE.ss01///P.ss01///Thorn.ss01///Q.ss01///R.ss01//S//ẞ///T.ss01///U.ss01///Uhorn.ss01///V.ss01///W.ss01///X.ss01///Y.ss01///Z.ss01// 
 
 */A.ss01 */B.ss01 *Ɓ*/C.ss01 */D.ss01 */Dcroat.ss01 */E.ss01 *Ə*/F.ss01 */G.ss01 */H.ss01 */Hbar.ss01 */I.ss01 *Ĳ*/J.ss01 */K.ss01 */L.ss01 */M.ss01 *
-*/N.ss01 */Eng.ss01 *O*Ơ*Ø*/OE.ss01 */P.ss01 */Thorn.ss01 */Q.ss01 */R.ss01 *S*ẞ*/T.ss01 */U.ss01 */Uhorn.ss01 */V.ss01 */W.ss01 */X.ss01 */Y.ss01  */Z.ss01 *
+*/N.ss01 */Eng.ss01 *O*Ơ*Ø*/OE.ss01 */P.ss01 */Thorn.ss01 */Q.ss01 */R.ss01 *S*ẞ*/T.ss01 */U.ss01 */Uhorn.ss01 */V.ss01 */W.ss01 */X.ss01 */Y.ss01 */Z.ss01 *
 
 •/A.ss01 •/B.ss01 •Ɓ•/C.ss01 •/D.ss01 •/Dcroat.ss01 •/E.ss01 •Ə•/F.ss01 •/G.ss01 •/H.ss01 •/Hbar.ss01 •/I.ss01 •Ĳ•/J.ss01 •/K.ss01 •/L.ss01 •/M.ss01 •
 •/N.ss01 •/Eng.ss01 •O•Ơ•Ø•/OE.ss01 •/P.ss01 •/Thorn.ss01 •/Q.ss01 •/R.ss01 •S•ẞ•/T.ss01 •/U.ss01 •/Uhorn.ss01 •/V.ss01 •/W.ss01 •/X.ss01 •/Y.ss01 •/Z.ss01 •
@@ -310,7 +310,9 @@ N™Ŋ™O™Ơ™Ø™Œ™P™Þ™Q™R™S™ẞ™T™U™Ư™V™W™X™
 
 
 
-"
+",
+"/I.ss01/I.ss01/Iishorttail-cy.ss01 C.«/I.ss01/I.ss01/I.ss01",
+"⟩∏"
 );
 classes = (
 {
@@ -2053,7 +2055,7 @@ stemValues = (
 106
 );
 userData = {
-GSCornerRadius = 30;
+GSCornerRadius = 45;
 GSOffsetHorizontal = 49;
 GSOffsetMakeStroke = 1;
 GSOffsetVertical = 48;
@@ -118053,10 +118055,82 @@ metricRight = bar;
 note = .notdef;
 },
 {
+color = 3;
+glyphname = "leftanglebracket-math";
+lastChange = "2026-12-08 14:39:56 +0000";
+layers = (
+{
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(397,-8,o),
+(412,25,o),
+(404,63,cs),
+(327,424,l),
+(481,782,ls),
+(502,833,o),
+(478,853,o),
+(440,853,cs),
+(417,853,o),
+(392,842,o),
+(383,821,cs),
+(213,430,l),
+(211,415,l),
+(295,33,ls),
+(301,5,o),
+(327,-8,o),
+(351,-8,cs)
+);
+}
+);
+width = 700;
+}
+);
+unicode = 10216;
+},
+{
+color = 3;
+glyphname = "rightanglebracket-math";
+lastChange = "2026-12-08 14:40:04 +0000";
+layers = (
+{
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(296,-8,o),
+(321,3,o),
+(330,24,cs),
+(500,415,l),
+(502,430,l),
+(418,812,ls),
+(412,840,o),
+(386,853,o),
+(362,853,cs),
+(316,853,o),
+(301,820,o),
+(309,782,cs),
+(386,421,l),
+(232,63,ls),
+(211,12,o),
+(235,-8,o),
+(273,-8,cs)
+);
+}
+);
+width = 700;
+}
+);
+unicode = 10217;
+},
+{
 glyphname = period;
 kernLeft = KO_period;
 kernRight = KO_period;
-lastChange = "2026-12-07 22:00:15 +0000";
+lastChange = "2026-12-08 14:09:48 +0000";
 layers = (
 {
 background = {
@@ -118132,7 +118206,7 @@ R = period;
 glyphname = comma;
 kernLeft = KO_period;
 kernRight = KO_period;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:09:54 +0000";
 layers = (
 {
 background = {
@@ -118183,24 +118257,24 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(90,-158,o),
-(101,-143,o),
-(126,-97,cs),
-(163,-29,o),
-(198,60,o),
-(198,109,cs),
-(198,152,o),
-(174,181,o),
-(125,181,cs),
-(77,181,o),
-(41,146,o),
-(41,77,cs),
-(41,10,o),
-(33,-38,o),
-(19,-95,cs),
-(8,-140,o),
-(30,-158,o),
-(64,-158,cs)
+(102,-158,o),
+(113,-143,o),
+(138,-97,cs),
+(175,-29,o),
+(210,60,o),
+(210,109,cs),
+(210,152,o),
+(186,181,o),
+(137,181,cs),
+(89,181,o),
+(53,146,o),
+(53,77,cs),
+(53,10,o),
+(45,-38,o),
+(31,-95,cs),
+(20,-140,o),
+(42,-158,o),
+(76,-158,cs)
 );
 }
 );
@@ -118220,7 +118294,7 @@ R = period;
 glyphname = colon;
 kernLeft = KO_colon;
 kernRight = KO_colon;
-lastChange = "2026-12-07 22:02:44 +0000";
+lastChange = "2026-12-08 14:09:54 +0000";
 layers = (
 {
 background = {
@@ -118319,7 +118393,7 @@ R = "spaced-off";
 glyphname = semicolon;
 kernLeft = KO_colon;
 kernRight = KO_colon;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:06:58 +0000";
 layers = (
 {
 background = {
@@ -118327,80 +118401,80 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(141,-42,o),
-(140,-48,o),
-(140,-53,cs),
-(140,-79,o),
-(158,-93,o),
-(180,-93,cs),
-(197,-93,o),
-(217,-84,o),
-(233,-63,cs),
-(243,-48,o),
-(258,-26,o),
-(273,-4,cs),
-(288,19,o),
-(303,42,o),
-(315,61,c),
-(323,75,o),
-(328,87,o),
-(328,100,cs),
-(328,118,o),
-(318,132,o),
-(303,142,cs),
-(289,152,o),
-(269,157,o),
-(251,157,cs),
-(236,157,o),
-(221,154,o),
-(209,147,cs),
-(197,140,o),
-(188,129,o),
-(184,116,cs),
-(178,94,o),
-(172,73,o),
-(167,53,cs),
-(164,45,o),
-(162,36,o),
-(160,28,cs),
-(157,19,o),
-(155,11,o),
-(153,3,cs),
-(148,-13,o),
-(145,-27,o),
-(143,-35,c)
+(134,-42,o),
+(133,-48,o),
+(133,-53,cs),
+(133,-79,o),
+(151,-93,o),
+(173,-93,cs),
+(190,-93,o),
+(210,-84,o),
+(226,-63,cs),
+(236,-48,o),
+(251,-26,o),
+(266,-4,cs),
+(281,19,o),
+(296,42,o),
+(308,61,c),
+(316,75,o),
+(321,87,o),
+(321,100,cs),
+(321,118,o),
+(311,132,o),
+(296,142,cs),
+(282,152,o),
+(262,157,o),
+(244,157,cs),
+(229,157,o),
+(214,154,o),
+(202,147,cs),
+(190,140,o),
+(181,129,o),
+(177,116,cs),
+(171,94,o),
+(165,73,o),
+(160,53,cs),
+(157,45,o),
+(155,36,o),
+(153,28,cs),
+(150,19,o),
+(148,11,o),
+(146,3,cs),
+(141,-13,o),
+(138,-27,o),
+(136,-35,c)
 );
 },
 {
 closed = 1;
 nodes = (
-(357,472,o),
-(329,500,o),
-(275,500,cs),
-(244,500,o),
-(221,489,o),
-(207,472,cs),
-(192,454,o),
-(186,431,o),
-(186,407,cs),
-(186,379,o),
-(194,360,o),
-(208,347,cs),
-(222,334,o),
-(242,328,o),
-(266,328,cs),
-(281,328,o),
-(293,330,o),
-(304,334,cs),
-(325,343,o),
-(338,356,o),
-(346,372,cs),
-(353,387,o),
-(356,401,o),
-(357,412,c),
-(357,417,o),
-(357,420,o),
-(357,421,cs)
+(350,472,o),
+(322,500,o),
+(268,500,cs),
+(237,500,o),
+(214,489,o),
+(200,472,cs),
+(185,454,o),
+(179,431,o),
+(179,407,cs),
+(179,379,o),
+(187,360,o),
+(201,347,cs),
+(215,334,o),
+(235,328,o),
+(259,328,cs),
+(274,328,o),
+(286,330,o),
+(297,334,cs),
+(318,343,o),
+(331,356,o),
+(339,372,cs),
+(346,387,o),
+(349,401,o),
+(350,412,c),
+(350,417,o),
+(350,420,o),
+(350,421,cs)
 );
 }
 );
@@ -118408,6 +118482,7 @@ nodes = (
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
 shapes = (
 {
+pos = (-7,0);
 ref = comma;
 },
 {
@@ -118418,7 +118493,6 @@ ref = period;
 width = 257;
 }
 );
-metricLeft = comma;
 note = semicolon;
 unicode = 59;
 userData = {
@@ -118462,7 +118536,7 @@ unicode = 8230;
 glyphname = exclam;
 kernLeft = KO_exclam;
 kernRight = KO_exclam;
-lastChange = "2026-12-07 22:05:25 +0000";
+lastChange = "2026-12-08 12:12:26 +0000";
 layers = (
 {
 background = {
@@ -118568,7 +118642,7 @@ L = "spaced-off";
 glyphname = exclamdown;
 kernLeft = KO_exclamdown;
 kernRight = KO_exclamdown;
-lastChange = "2026-12-07 22:08:09 +0000";
+lastChange = "2026-12-08 14:10:06 +0000";
 layers = (
 {
 background = {
@@ -118673,7 +118747,7 @@ R = "spaced-off";
 glyphname = question;
 kernLeft = KO_question;
 kernRight = KO_question;
-lastChange = "2026-12-07 21:54:30 +0000";
+lastChange = "2026-12-08 12:16:10 +0000";
 layers = (
 {
 background = {
@@ -118803,7 +118877,7 @@ L = "spaced-off";
 glyphname = questiondown;
 kernLeft = KO_questiondown;
 kernRight = KO_questiondown;
-lastChange = "2026-12-07 21:57:19 +0000";
+lastChange = "2026-12-08 14:30:25 +0000";
 layers = (
 {
 background = {
@@ -118950,7 +119024,7 @@ R = "spaced-off";
 glyphname = periodcentered;
 kernLeft = KO_hyphen;
 kernRight = KO_hyphen;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:02:36 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -118974,7 +119048,7 @@ R = NoKerning;
 },
 {
 glyphname = bullet;
-lastChange = "2026-12-07 21:51:36 +0000";
+lastChange = "2026-12-08 13:12:06 +0000";
 layers = (
 {
 background = {
@@ -119046,7 +119120,7 @@ R = NoKerning;
 glyphname = asterisk;
 kernLeft = KO_asterisk;
 kernRight = KO_asterisk;
-lastChange = "2026-12-07 21:40:04 +0000";
+lastChange = "2026-12-08 13:12:09 +0000";
 layers = (
 {
 background = {
@@ -119906,7 +119980,7 @@ unicode = 35;
 glyphname = slash;
 kernLeft = KO_slash;
 kernRight = KO_slash;
-lastChange = "2026-12-07 21:37:39 +0000";
+lastChange = "2026-12-08 13:12:15 +0000";
 layers = (
 {
 background = {
@@ -119954,7 +120028,7 @@ nodes = (
 );
 }
 );
-width = 509;
+width = 499;
 }
 );
 note = slash;
@@ -119971,7 +120045,7 @@ R = slash;
 glyphname = backslash;
 kernLeft = KO_backslash;
 kernRight = KO_backslash;
-lastChange = "2026-12-07 21:35:44 +0000";
+lastChange = "2026-12-08 13:12:18 +0000";
 layers = (
 {
 background = {
@@ -120035,7 +120109,7 @@ R = "spaced-off";
 glyphname = periodcentered.loclCAT;
 kernLeft = KO_periodcentered.loclCAT;
 kernRight = KO_periodcentered.loclCAT;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:08:30 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -120052,7 +120126,7 @@ width = 257;
 glyphname = periodcentered.loclCAT.case;
 kernLeft = KO_periodcentered.loclCAT.case;
 kernRight = KO_periodcentered.loclCAT.case;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:08:33 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -120069,7 +120143,7 @@ width = 257;
 glyphname = hyphen;
 kernLeft = KO_hyphen;
 kernRight = KO_hyphen;
-lastChange = "2026-12-07 21:29:22 +0000";
+lastChange = "2026-12-08 12:33:28 +0000";
 layers = (
 {
 background = {
@@ -120144,7 +120218,7 @@ R = hyphen;
 },
 {
 glyphname = softhyphen;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:10:33 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -120165,7 +120239,7 @@ R = hyphen;
 glyphname = endash;
 kernLeft = KO_hyphen;
 kernRight = KO_hyphen;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:16:57 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -120244,6 +120318,23 @@ R = dashes;
 };
 },
 {
+color = 3;
+glyphname = hyphentwo;
+lastChange = "2026-12-08 14:34:12 +0000";
+layers = (
+{
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+ref = hyphen;
+}
+);
+width = 393;
+}
+);
+unicode = 8208;
+},
+{
 glyphname = underscore;
 kernLeft = KO_underscore;
 kernRight = KO_underscore;
@@ -120288,7 +120379,7 @@ R = underscore;
 glyphname = parenleft;
 kernLeft = KO_parenleft;
 kernRight = KO_parenleft;
-lastChange = "2026-12-07 21:26:54 +0000";
+lastChange = "2026-12-08 14:07:48 +0000";
 layers = (
 {
 background = {
@@ -120447,7 +120538,7 @@ R = parenthesis;
 glyphname = parenright;
 kernLeft = KO_parenright;
 kernRight = KO_parenright;
-lastChange = "2026-12-07 11:35:59 +0000";
+lastChange = "2026-12-08 14:02:58 +0000";
 layers = (
 {
 background = {
@@ -120600,7 +120691,7 @@ L = parenthesis;
 glyphname = braceleft;
 kernLeft = KO_braceleft;
 kernRight = KO_braceleft;
-lastChange = "2026-12-07 11:43:13 +0000";
+lastChange = "2026-12-08 14:10:42 +0000";
 layers = (
 {
 background = {
@@ -120844,7 +120935,7 @@ R = parenthesis;
 glyphname = braceright;
 kernLeft = KO_braceright;
 kernRight = KO_braceright;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:08:04 +0000";
 layers = (
 {
 background = {
@@ -121229,7 +121320,7 @@ R = NoKerning;
 glyphname = quotesinglbase;
 kernLeft = KO_period;
 kernRight = KO_period;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:13:12 +0000";
 layers = (
 {
 background = {
@@ -121237,23 +121328,23 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(77,-158,o),
-(94,-145,o),
-(117,-97,cs),
-(171,16,ls),
-(189,53,o),
-(195,78,o),
-(195,99,cs),
-(195,152,o),
-(166,181,o),
-(117,181,cs),
-(63,181,o),
-(29,137,o),
-(20,77,cs),
-(-2,-75,ls),
-(-11,-135,o),
-(10,-158,o),
-(47,-158,cs)
+(89,-158,o),
+(106,-145,o),
+(129,-97,cs),
+(183,16,ls),
+(201,53,o),
+(207,78,o),
+(207,99,cs),
+(207,152,o),
+(178,181,o),
+(129,181,cs),
+(75,181,o),
+(41,137,o),
+(32,77,cs),
+(10,-75,ls),
+(1,-135,o),
+(22,-158,o),
+(59,-158,cs)
 );
 }
 );
@@ -121263,24 +121354,24 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(90,-158,o),
-(101,-143,o),
-(126,-97,cs),
-(163,-29,o),
-(198,60,o),
-(198,109,cs),
-(198,152,o),
-(174,181,o),
-(125,181,cs),
-(77,181,o),
-(41,146,o),
-(41,77,cs),
-(41,10,o),
-(33,-38,o),
-(19,-95,cs),
-(8,-140,o),
-(30,-158,o),
-(64,-158,cs)
+(102,-158,o),
+(113,-143,o),
+(138,-97,cs),
+(175,-29,o),
+(210,60,o),
+(210,109,cs),
+(210,152,o),
+(186,181,o),
+(137,181,cs),
+(89,181,o),
+(53,146,o),
+(53,77,cs),
+(53,10,o),
+(45,-38,o),
+(31,-95,cs),
+(20,-140,o),
+(42,-158,o),
+(76,-158,cs)
 );
 }
 );
@@ -121431,7 +121522,7 @@ R = quotes;
 glyphname = quotedblleft;
 kernLeft = KO_quotedblleft;
 kernRight = KO_quotedblleft;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:13:29 +0000";
 layers = (
 {
 background = {
@@ -121548,7 +121639,7 @@ R = quotes;
 glyphname = quotedblright;
 kernLeft = KO_quotedblleft;
 kernRight = KO_quotedblleft;
-lastChange = "2026-12-07 11:45:54 +0000";
+lastChange = "2026-12-08 14:03:13 +0000";
 layers = (
 {
 background = {
@@ -121813,7 +121904,7 @@ R = quotes;
 glyphname = guillemetleft;
 kernLeft = KO_guillemetleft;
 kernRight = KO_guillemetleft;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:30:55 +0000";
 layers = (
 {
 background = {
@@ -122022,7 +122113,7 @@ R = quotes;
 glyphname = guillemetright;
 kernLeft = KO_guillemetright;
 kernRight = KO_guillemetright;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:30:53 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -122087,7 +122178,7 @@ R = quotes;
 glyphname = guilsinglleft;
 kernLeft = KO_guillemetleft;
 kernRight = KO_guillemetleft;
-lastChange = "2026-12-07 15:37:58 +0000";
+lastChange = "2026-12-08 13:12:54 +0000";
 layers = (
 {
 background = {
@@ -122157,7 +122248,7 @@ R = quotes;
 glyphname = guilsinglright;
 kernLeft = KO_guillemetright;
 kernRight = KO_guillemetright;
-lastChange = "2026-12-07 15:37:18 +0000";
+lastChange = "2026-12-08 13:12:58 +0000";
 layers = (
 {
 background = {
@@ -122227,7 +122318,7 @@ R = quotes;
 glyphname = quotedbl;
 kernLeft = KO_quotedblleft;
 kernRight = KO_quotedblleft;
-lastChange = "2026-12-07 11:45:54 +0000";
+lastChange = "2026-12-08 14:29:18 +0000";
 layers = (
 {
 background = {
@@ -122350,7 +122441,7 @@ R = quotes;
 glyphname = quotesingle;
 kernLeft = KO_quotedblleft;
 kernRight = KO_quotedblleft;
-lastChange = "2026-12-07 11:45:54 +0000";
+lastChange = "2026-12-08 14:29:20 +0000";
 layers = (
 {
 background = {
@@ -122425,7 +122516,7 @@ R = quotes;
 glyphname = florin;
 kernLeft = KO_florin;
 kernRight = KO_florin;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:34:05 +0000";
 layers = (
 {
 background = {
@@ -122542,7 +122633,7 @@ unicode = 402;
 glyphname = at;
 kernLeft = KO_at;
 kernRight = KO_at;
-lastChange = "2026-12-07 21:03:26 +0000";
+lastChange = "2026-12-08 14:21:53 +0000";
 layers = (
 {
 background = {
@@ -122713,7 +122804,7 @@ R = symbols;
 glyphname = ampersand;
 kernLeft = KO_ampersand;
 kernRight = KO_ampersand;
-lastChange = "2026-12-07 20:53:53 +0000";
+lastChange = "2026-12-08 14:21:57 +0000";
 layers = (
 {
 background = {
@@ -122850,7 +122941,7 @@ R = symbols;
 },
 {
 glyphname = paragraph;
-lastChange = "2026-12-07 15:40:26 +0000";
+lastChange = "2026-12-08 14:31:10 +0000";
 layers = (
 {
 background = {
@@ -123009,7 +123100,7 @@ R = NoKerning;
 glyphname = section;
 kernLeft = KO_section;
 kernRight = KO_section;
-lastChange = "2026-12-07 15:47:40 +0000";
+lastChange = "2026-12-08 14:31:14 +0000";
 layers = (
 {
 background = {
@@ -123208,7 +123299,7 @@ R = symbols;
 glyphname = copyright;
 kernLeft = KO_copyright;
 kernRight = KO_copyright;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:22:07 +0000";
 layers = (
 {
 background = {
@@ -123636,7 +123727,7 @@ L = superiors;
 glyphname = trademark;
 kernLeft = KO_trademark;
 kernRight = KO_trademark;
-lastChange = "2026-12-07 20:47:08 +0000";
+lastChange = "2026-12-08 14:22:11 +0000";
 layers = (
 {
 background = {
@@ -123931,7 +124022,7 @@ L = superiors;
 glyphname = degree;
 kernLeft = KO_degree;
 kernRight = KO_degree;
-lastChange = "2026-12-07 15:50:20 +0000";
+lastChange = "2026-12-08 14:29:38 +0000";
 layers = (
 {
 background = {
@@ -124022,8 +124113,195 @@ R = superiors;
 };
 },
 {
+color = 3;
+glyphname = minute;
+kernLeft = KO_quotedblleft;
+kernRight = KO_quotedblleft;
+lastChange = "2026-12-08 14:35:03 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(188,502,o),
+(222,514,o),
+(232,561,cs),
+(272,745,ls),
+(287,814,o),
+(264,844,o),
+(206,844,cs),
+(162,844,o),
+(122,827,o),
+(114,752,cs),
+(94,561,ls),
+(89,514,o),
+(121,502,o),
+(154,502,cs)
+);
+}
+);
+};
+guides = (
+{
+angle = 83;
+pos = (97,460);
+},
+{
+angle = 83;
+pos = (219,460);
+}
+);
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(198,525,o),
+(230,536,o),
+(240,581,cs),
+(277,754,ls),
+(291,819,o),
+(270,847,o),
+(220,847,cs),
+(183,847,o),
+(145,831,o),
+(138,760,cs),
+(119,581,ls),
+(114,536,o),
+(144,525,o),
+(171,525,cs)
+);
+}
+);
+width = 250;
+}
+);
+note = quotesingle;
+unicode = 8242;
+},
+{
+color = 3;
+glyphname = second;
+kernLeft = KO_quotedblleft;
+kernRight = KO_quotedblleft;
+lastChange = "2026-12-08 14:34:38 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(310,579,o),
+(321,583,o),
+(331,590,cs),
+(351,605,o),
+(358,634,o),
+(369,668,cs),
+(380,701,o),
+(391,739,o),
+(402,777,cs),
+(408,795,o),
+(412,813,o),
+(417,828,cs),
+(419,837,o),
+(421,845,o),
+(421,853,cs),
+(421,871,o),
+(413,885,o),
+(402,894,cs),
+(390,902,o),
+(374,906,o),
+(358,906,cs),
+(339,906,o),
+(318,900,o),
+(303,890,cs),
+(287,879,o),
+(276,863,o),
+(276,844,c),
+(273,811,o),
+(271,781,o),
+(268,752,cs),
+(266,729,o),
+(265,703,o),
+(263,680,cs),
+(262,658,o),
+(261,638,o),
+(261,626,cs),
+(261,595,o),
+(279,579,o),
+(300,579,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(122,579,o),
+(133,583,o),
+(143,590,cs),
+(164,605,o),
+(171,634,o),
+(182,668,cs),
+(192,701,o),
+(204,739,o),
+(215,777,cs),
+(220,795,o),
+(225,813,o),
+(229,828,cs),
+(232,837,o),
+(233,845,o),
+(233,853,cs),
+(233,871,o),
+(226,885,o),
+(214,894,cs),
+(203,902,o),
+(187,906,o),
+(171,906,cs),
+(151,906,o),
+(131,900,o),
+(115,890,cs),
+(99,879,o),
+(89,863,o),
+(89,844,c),
+(86,811,o),
+(83,781,o),
+(81,752,cs),
+(79,729,o),
+(77,703,o),
+(76,680,cs),
+(74,658,o),
+(73,638,o),
+(73,626,cs),
+(73,595,o),
+(91,579,o),
+(112,579,cs)
+);
+}
+);
+};
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+ref = quotesingle;
+},
+{
+pos = (220,0);
+ref = quotesingle;
+}
+);
+width = 470;
+}
+);
+metricLeft = quotesingle;
+metricRight = quotesingle;
+note = quotedbl;
+unicode = 8243;
+},
+{
 glyphname = bar;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:57:42 +0000";
 layers = (
 {
 background = {
@@ -124096,7 +124374,7 @@ R = NoKerning;
 },
 {
 glyphname = brokenbar;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:57:44 +0000";
 layers = (
 {
 background = {
@@ -124183,7 +124461,7 @@ unicode = 166;
 glyphname = dagger;
 kernLeft = KO_dagger;
 kernRight = KO_dagger;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:22:19 +0000";
 layers = (
 {
 background = {
@@ -124259,7 +124537,7 @@ unicode = 8224;
 glyphname = daggerdbl;
 kernLeft = KO_daggerdbl;
 kernRight = KO_daggerdbl;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 14:22:24 +0000";
 layers = (
 {
 background = {
@@ -124354,7 +124632,7 @@ unicode = 8225;
 glyphname = numero;
 kernLeft = KO_numero;
 kernRight = KO_numero;
-lastChange = "2026-12-07 15:51:02 +0000";
+lastChange = "2026-12-08 12:04:38 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -125014,7 +125292,7 @@ unicode = 164;
 glyphname = dollar;
 kernLeft = KO_dollar;
 kernRight = KO_dollar;
-lastChange = "2026-12-07 15:54:12 +0000";
+lastChange = "2026-12-08 13:14:02 +0000";
 layers = (
 {
 background = {
@@ -125115,7 +125393,7 @@ R = symbols;
 },
 {
 glyphname = dong;
-lastChange = "2026-12-07 15:54:51 +0000";
+lastChange = "2026-12-08 14:11:49 +0000";
 layers = (
 {
 background = {
@@ -125298,7 +125576,7 @@ R = symbols;
 glyphname = euro;
 kernLeft = KO_euro;
 kernRight = KO_euro;
-lastChange = "2026-12-07 15:57:07 +0000";
+lastChange = "2026-12-08 13:14:06 +0000";
 layers = (
 {
 background = {
@@ -125435,7 +125713,7 @@ R = symbols;
 {
 color = 3;
 glyphname = franc;
-lastChange = "2026-12-07 15:57:57 +0000";
+lastChange = "2026-12-08 13:01:59 +0000";
 layers = (
 {
 background = {
@@ -125681,7 +125959,7 @@ unicode = 8355;
 glyphname = guarani;
 kernLeft = KO_guarani;
 kernRight = KO_guarani;
-lastChange = "2026-12-07 15:58:39 +0000";
+lastChange = "2026-12-08 14:11:56 +0000";
 layers = (
 {
 background = {
@@ -125837,7 +126115,7 @@ R = symbols;
 glyphname = hryvnia;
 kernLeft = KO_hryvnia;
 kernRight = KO_hryvnia;
-lastChange = "2026-12-07 15:59:18 +0000";
+lastChange = "2026-12-08 13:14:37 +0000";
 layers = (
 {
 background = {
@@ -126040,7 +126318,7 @@ R = symbols;
 },
 {
 glyphname = kip;
-lastChange = "2026-12-07 15:59:59 +0000";
+lastChange = "2026-12-08 14:11:59 +0000";
 layers = (
 {
 background = {
@@ -126249,7 +126527,7 @@ R = symbols;
 glyphname = lira;
 kernLeft = KO_lira;
 kernRight = KO_sterling;
-lastChange = "2026-12-07 16:00:35 +0000";
+lastChange = "2026-12-08 14:12:02 +0000";
 layers = (
 {
 background = {
@@ -126403,7 +126681,7 @@ R = symbols;
 glyphname = liraTurkish;
 kernLeft = KO_liraTurkish;
 kernRight = KO_liraTurkish;
-lastChange = "2026-12-07 16:01:17 +0000";
+lastChange = "2026-12-08 13:14:45 +0000";
 layers = (
 {
 background = {
@@ -126542,7 +126820,7 @@ R = symbols;
 },
 {
 glyphname = manat;
-lastChange = "2026-12-07 16:01:48 +0000";
+lastChange = "2026-12-08 14:09:21 +0000";
 layers = (
 {
 background = {
@@ -126655,7 +126933,7 @@ R = symbols;
 glyphname = naira;
 kernLeft = KO_naira;
 kernRight = KO_naira;
-lastChange = "2026-12-07 16:02:26 +0000";
+lastChange = "2026-12-08 13:15:03 +0000";
 layers = (
 {
 background = {
@@ -126843,7 +127121,7 @@ R = symbols;
 {
 color = 3;
 glyphname = peseta;
-lastChange = "2026-12-07 16:03:01 +0000";
+lastChange = "2026-12-08 13:15:07 +0000";
 layers = (
 {
 background = {
@@ -127089,7 +127367,7 @@ unicode = 8359;
 glyphname = peso;
 kernLeft = KO_peso;
 kernRight = KO_peso;
-lastChange = "2026-12-07 16:03:45 +0000";
+lastChange = "2026-12-08 13:15:12 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -127203,7 +127481,7 @@ R = symbols;
 glyphname = ruble;
 kernLeft = KO_ruble;
 kernRight = KO_ruble;
-lastChange = "2026-12-07 16:04:26 +0000";
+lastChange = "2026-12-08 13:15:15 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -127307,7 +127585,7 @@ R = symbols;
 glyphname = rupeeIndian;
 kernLeft = KO_rupeeIndian;
 kernRight = KO_rupeeIndian;
-lastChange = "2026-12-07 16:05:05 +0000";
+lastChange = "2026-12-08 14:12:12 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -127603,7 +127881,7 @@ R = symbols;
 glyphname = tenge;
 kernLeft = KO_tenge;
 kernRight = KO_tenge;
-lastChange = "2026-12-07 16:06:28 +0000";
+lastChange = "2026-12-08 13:15:23 +0000";
 layers = (
 {
 background = {
@@ -127763,7 +128041,7 @@ R = symbols;
 glyphname = tugrik;
 kernLeft = KO_tugrik;
 kernRight = KO_tugrik;
-lastChange = "2026-12-07 16:07:16 +0000";
+lastChange = "2026-12-08 13:15:27 +0000";
 layers = (
 {
 layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
@@ -127863,7 +128141,7 @@ R = symbols;
 glyphname = won;
 kernLeft = KO_won;
 kernRight = KO_won;
-lastChange = "2026-12-07 16:08:06 +0000";
+lastChange = "2026-12-08 13:15:30 +0000";
 layers = (
 {
 background = {
@@ -128086,7 +128364,7 @@ R = symbols;
 glyphname = yen;
 kernLeft = KO_yen;
 kernRight = KO_yen;
-lastChange = "2026-12-07 16:08:58 +0000";
+lastChange = "2026-12-08 13:15:35 +0000";
 layers = (
 {
 background = {
@@ -128268,6 +128546,98 @@ L = math;
 R = math;
 };
 };
+},
+{
+color = 3;
+glyphname = commercialMinusSign;
+kernLeft = KO_divisionslash;
+kernRight = KO_divisionslash;
+lastChange = "2026-12-08 14:36:20 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(642,830,ls),
+(685,911,o),
+(589,986,o),
+(538,890,cs),
+(119,104,ls),
+(69,10,o),
+(176,-42,o),
+(214,28,cs)
+);
+}
+);
+};
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(182,-5,o),
+(202,5,o),
+(214,27,cs),
+(642,830,ls),
+(650,844,o),
+(653,858,o),
+(653,871,cs),
+(653,907,o),
+(627,935,o),
+(597,935,cs),
+(577,935,o),
+(555,922,o),
+(538,890,cs),
+(119,103,ls),
+(110,86,o),
+(105,70,o),
+(105,55,cs),
+(105,18,o),
+(134,-5,o),
+(163,-5,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(527,-5,o),
+(563,35,o),
+(563,96,cs),
+(563,151,o),
+(533,181,o),
+(474,181,cs),
+(412,181,o),
+(377,141,o),
+(377,82,cs),
+(377,33,o),
+(405,-5,o),
+(466,-5,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(255,749,o),
+(291,789,o),
+(291,850,cs),
+(291,905,o),
+(261,935,o),
+(202,935,cs),
+(140,935,o),
+(105,895,o),
+(105,836,cs),
+(105,787,o),
+(133,749,o),
+(194,749,cs)
+);
+}
+);
+width = 700;
+}
+);
+unicode = 8274;
 },
 {
 glyphname = divisionslash;
@@ -129909,7 +130279,7 @@ unicode = 8730;
 glyphname = micro;
 kernLeft = KO_micro;
 kernRight = KO_micro;
-lastChange = "2026-11-27 11:15:15 +0000";
+lastChange = "2026-12-08 12:07:04 +0000";
 layers = (
 {
 background = {
@@ -130121,7 +130491,7 @@ unicode = 8706;
 glyphname = percent;
 kernLeft = KO_percent;
 kernRight = KO_percent;
-lastChange = "2026-12-07 16:09:43 +0000";
+lastChange = "2026-12-08 14:31:44 +0000";
 layers = (
 {
 background = {
@@ -139772,6 +140142,193 @@ R = quotes;
 };
 },
 {
+color = 3;
+glyphname = doubleprimemod;
+kernLeft = KO_quotedblleft;
+kernRight = KO_quotedblleft;
+lastChange = "2026-12-08 14:35:15 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(310,579,o),
+(321,583,o),
+(331,590,cs),
+(351,605,o),
+(358,634,o),
+(369,668,cs),
+(380,701,o),
+(391,739,o),
+(402,777,cs),
+(408,795,o),
+(412,813,o),
+(417,828,cs),
+(419,837,o),
+(421,845,o),
+(421,853,cs),
+(421,871,o),
+(413,885,o),
+(402,894,cs),
+(390,902,o),
+(374,906,o),
+(358,906,cs),
+(339,906,o),
+(318,900,o),
+(303,890,cs),
+(287,879,o),
+(276,863,o),
+(276,844,c),
+(273,811,o),
+(271,781,o),
+(268,752,cs),
+(266,729,o),
+(265,703,o),
+(263,680,cs),
+(262,658,o),
+(261,638,o),
+(261,626,cs),
+(261,595,o),
+(279,579,o),
+(300,579,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(122,579,o),
+(133,583,o),
+(143,590,cs),
+(164,605,o),
+(171,634,o),
+(182,668,cs),
+(192,701,o),
+(204,739,o),
+(215,777,cs),
+(220,795,o),
+(225,813,o),
+(229,828,cs),
+(232,837,o),
+(233,845,o),
+(233,853,cs),
+(233,871,o),
+(226,885,o),
+(214,894,cs),
+(203,902,o),
+(187,906,o),
+(171,906,cs),
+(151,906,o),
+(131,900,o),
+(115,890,cs),
+(99,879,o),
+(89,863,o),
+(89,844,c),
+(86,811,o),
+(83,781,o),
+(81,752,cs),
+(79,729,o),
+(77,703,o),
+(76,680,cs),
+(74,658,o),
+(73,638,o),
+(73,626,cs),
+(73,595,o),
+(91,579,o),
+(112,579,cs)
+);
+}
+);
+};
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+ref = quotesingle;
+},
+{
+pos = (220,0);
+ref = quotesingle;
+}
+);
+width = 470;
+}
+);
+metricLeft = quotesingle;
+metricRight = quotesingle;
+note = quotedbl;
+unicode = 698;
+},
+{
+color = 3;
+glyphname = primemod;
+kernLeft = KO_quotedblleft;
+kernRight = KO_quotedblleft;
+lastChange = "2026-12-08 14:35:15 +0000";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(188,502,o),
+(222,514,o),
+(232,561,cs),
+(272,745,ls),
+(287,814,o),
+(264,844,o),
+(206,844,cs),
+(162,844,o),
+(122,827,o),
+(114,752,cs),
+(94,561,ls),
+(89,514,o),
+(121,502,o),
+(154,502,cs)
+);
+}
+);
+};
+guides = (
+{
+angle = 83;
+pos = (97,460);
+},
+{
+angle = 83;
+pos = (219,460);
+}
+);
+layerId = "ECEFE970-1BBB-4E0A-A452-CEB55884B4A3";
+shapes = (
+{
+closed = 1;
+nodes = (
+(198,525,o),
+(230,536,o),
+(240,581,cs),
+(277,754,ls),
+(291,819,o),
+(270,847,o),
+(220,847,cs),
+(183,847,o),
+(145,831,o),
+(138,760,cs),
+(119,581,ls),
+(114,536,o),
+(144,525,o),
+(171,525,cs)
+);
+}
+);
+width = 250;
+}
+);
+note = quotesingle;
+unicode = 697;
+},
+{
 glyphname = "descendercomb-cy";
 lastChange = "2026-11-27 11:15:03 +0000";
 layers = (
@@ -140686,7 +141243,6 @@ itildebelow = -30;
 "@MMK_R_KO_edieresis-cy" = -40;
 "@MMK_R_KO_el-cy" = -20;
 "@MMK_R_KO_ereversed-cy" = -40;
-"@MMK_R_KO_g" = -20;
 "@MMK_R_KO_ge-cy" = -30;
 "@MMK_R_KO_gestroke-cy" = -20;
 "@MMK_R_KO_h" = -20;
@@ -140713,25 +141269,6 @@ itildebelow = -30;
 "@MMK_R_KO_ze-cy" = -50;
 "@MMK_R_KO_zedescender-cy" = -40;
 "enlefthook-cy" = -30;
-};
-"@MMK_L_KO_Be-cy.ss01" = {
-"@MMK_R_KO_Be-cy.ss01" = -5;
-"@MMK_R_KO_Che-cy" = -50;
-"@MMK_R_KO_Cheabkhasian-cy" = -40;
-"@MMK_R_KO_F" = -10;
-"@MMK_R_KO_Hardsign-cy" = -60;
-"@MMK_R_KO_J.ss01" = -30;
-"@MMK_R_KO_Kabashkir-cy.ss01" = -70;
-"@MMK_R_KO_T.ss01" = -70;
-"@MMK_R_KO_Ustraight-cy" = -90;
-"@MMK_R_KO_V.ss01" = -30;
-"@MMK_R_KO_X.ss01" = 0;
-"@MMK_R_KO_Y.ss01" = -10;
-"@MMK_R_KO_Ya-cy.ss01" = -20;
-"@MMK_R_KO_Yusbig-cy.ss01" = -20;
-"@MMK_R_KO_Zhe-cy.ss01" = -20;
-"@MMK_R_KO_b" = -10;
-"@MMK_R_KO_ge-cy" = -10;
 };
 "@MMK_L_KO_C" = {
 "@MMK_R_KO_a" = -25;
@@ -140843,15 +141380,6 @@ bullet = 40;
 "@MMK_R_KO_yeru-cy" = -10;
 "@MMK_R_KO_yusbig-cy" = 10;
 };
-"@MMK_L_KO_D" = {
-"@MMK_R_KO_El-cy.ss01" = -30;
-"@MMK_R_KO_Ereversed-cy" = -20;
-"@MMK_R_KO_Hardsign-cy" = -30;
-"@MMK_R_KO_T.ss01" = -40;
-"@MMK_R_KO_X.ss01" = -10;
-"@MMK_R_KO_Ze-cy" = -5;
-"@MMK_R_KO_Zhe-cy.ss01" = -20;
-};
 "@MMK_L_KO_Dje-cy" = {
 "@MMK_R_KO_cheabkhasian-cy" = -40;
 "@MMK_R_KO_el-cy" = 10;
@@ -140864,40 +141392,6 @@ bullet = 40;
 "@MMK_R_KO_x" = -5;
 "@MMK_R_KO_yusbig-cy" = 0;
 "@MMK_R_KO_z.ss01" = -20;
-};
-"@MMK_L_KO_Dje-cy.ss01" = {
-"@MMK_R_KO_A" = -10;
-"@MMK_R_KO_B.ss01" = -10;
-"@MMK_R_KO_Be-cy.ss01" = -30;
-"@MMK_R_KO_Che-cy" = -90;
-"@MMK_R_KO_Cheabkhasian-cy" = -60;
-"@MMK_R_KO_D" = -30;
-"@MMK_R_KO_E.ss01" = -20;
-"@MMK_R_KO_Ef-cy.ss01" = -20;
-"@MMK_R_KO_Ereversed-cy" = -30;
-"@MMK_R_KO_Ge-cy.ss01" = -20;
-"@MMK_R_KO_Gestrokehook" = -20;
-"@MMK_R_KO_H.ss01" = -10;
-"@MMK_R_KO_Hardsign-cy" = -100;
-"@MMK_R_KO_J.ss01" = -70;
-"@MMK_R_KO_K.ss01" = -10;
-"@MMK_R_KO_Kabashkir-cy.ss01" = -160;
-"@MMK_R_KO_O" = -30;
-"@MMK_R_KO_P.ss01" = -20;
-"@MMK_R_KO_Pe-cy.ss01" = -20;
-"@MMK_R_KO_S" = -10;
-"@MMK_R_KO_Schwa-cy" = -40;
-"@MMK_R_KO_T.ss01" = -90;
-"@MMK_R_KO_Ustraight-cy" = -110;
-"@MMK_R_KO_V.ss01" = -50;
-"@MMK_R_KO_Y.ss01" = -40;
-"@MMK_R_KO_Ya-cy.ss01" = -40;
-"@MMK_R_KO_Yat-cy" = -40;
-"@MMK_R_KO_Yeru-cy" = -20;
-"@MMK_R_KO_Yusbig-cy.ss01" = -40;
-"@MMK_R_KO_Ze-cy" = -10;
-"@MMK_R_KO_Zhe-cy.ss01" = -40;
-"Reversedze-cy.ss01" = -20;
 };
 "@MMK_L_KO_Dzeabkhasian-cy" = {
 "@MMK_R_KO_A" = -20;
@@ -141192,9 +141686,6 @@ tbar = 10;
 "Reversedze-cy.ss01" = -30;
 "enlefthook-cy" = -20;
 };
-"@MMK_L_KO_Elhook-cy.ss01" = {
-"@MMK_R_KO_A" = -10;
-};
 "@MMK_L_KO_EnGe-cy" = {
 "@MMK_R_KO_be-cy" = 20;
 "@MMK_R_KO_cheabkhasian-cy" = -70;
@@ -141202,37 +141693,6 @@ tbar = 10;
 "@MMK_R_KO_kabashkir-cy" = -10;
 "@MMK_R_KO_s" = 5;
 "@MMK_R_KO_x" = 10;
-};
-"@MMK_L_KO_EnGe-cy.ss01" = {
-"@MMK_R_KO_A" = -30;
-"@MMK_R_KO_Be-cy.ss01" = 10;
-"@MMK_R_KO_Cheabkhasian-cy" = -50;
-"@MMK_R_KO_D" = 60;
-"@MMK_R_KO_Ef-cy.ss01" = -60;
-"@MMK_R_KO_El-cy.ss01" = -130;
-"@MMK_R_KO_Ge-cy.ss01" = 30;
-"@MMK_R_KO_Gestrokehook" = -20;
-"@MMK_R_KO_Hardsign-cy" = 70;
-"@MMK_R_KO_Kabashkir-cy.ss01" = 70;
-"@MMK_R_KO_O" = -40;
-"@MMK_R_KO_P.ss01" = 30;
-"@MMK_R_KO_Pe-cy.ss01" = 30;
-"@MMK_R_KO_Schwa-cy" = -20;
-"@MMK_R_KO_T.ss01" = 70;
-"@MMK_R_KO_Ustraight-cy" = 40;
-"@MMK_R_KO_Yat-cy" = 10;
-"@MMK_R_KO_Yeru-cy" = -20;
-"@MMK_R_KO_Yusbig-cy.ss01" = 10;
-"@MMK_R_KO_Zhe-cy.ss01" = 40;
-"Reversedze-cy.ss01" = -20;
-};
-"@MMK_L_KO_Endescender-cy.ss01" = {
-"@MMK_R_KO_El-cy.ss01" = 20;
-"@MMK_R_KO_J.ss01" = -10;
-"@MMK_R_KO_Kabashkir-cy.ss01" = -20;
-"@MMK_R_KO_Ustraight-cy" = -10;
-"@MMK_R_KO_X.ss01" = 60;
-"@MMK_R_KO_Zhe-cy.ss01" = 20;
 };
 "@MMK_L_KO_Entail-cy.ss01" = {
 "@MMK_R_KO_El-cy.ss01" = 30;
@@ -141553,30 +142013,6 @@ bullet = 140;
 "@MMK_R_KO_zedescender-cy" = -70;
 "enlefthook-cy" = -70;
 };
-"@MMK_L_KO_Ge-cy.ss01" = {
-"@MMK_R_KO_A" = -40;
-"@MMK_R_KO_B.ss01" = 20;
-"@MMK_R_KO_Be-cy.ss01" = 50;
-"@MMK_R_KO_Cheabkhasian-cy" = -60;
-"@MMK_R_KO_D" = 80;
-"@MMK_R_KO_Ef-cy.ss01" = -75;
-"@MMK_R_KO_El-cy.ss01" = -110;
-"@MMK_R_KO_Ge-cy.ss01" = 60;
-"@MMK_R_KO_Hardsign-cy" = 100;
-"@MMK_R_KO_Kabashkir-cy.ss01" = 100;
-"@MMK_R_KO_O" = -40;
-"@MMK_R_KO_P.ss01" = 60;
-"@MMK_R_KO_Pe-cy.ss01" = 60;
-"@MMK_R_KO_Schwa-cy" = -10;
-"@MMK_R_KO_T.ss01" = 90;
-"@MMK_R_KO_Ustraight-cy" = 70;
-"@MMK_R_KO_X.ss01" = 20;
-"@MMK_R_KO_Ya-cy.ss01" = -20;
-"@MMK_R_KO_Yeru-cy" = -40;
-"@MMK_R_KO_Yusbig-cy.ss01" = 40;
-"@MMK_R_KO_Zhe-cy.ss01" = 70;
-"Reversedze-cy.ss01" = -20;
-};
 "@MMK_L_KO_Gemiddlehook-cy.ss01" = {
 "@MMK_R_KO_A" = -10;
 "@MMK_R_KO_Be-cy.ss01" = -45;
@@ -141643,57 +142079,6 @@ bullet = 140;
 "@MMK_R_KO_exclam" = -20;
 "@MMK_R_KO_quotedblleft" = -30;
 bullet = 20;
-};
-"@MMK_L_KO_Gestroke-cy" = {
-"@MMK_R_KO_A" = -30;
-"@MMK_R_KO_B.ss01" = 20;
-"@MMK_R_KO_Be-cy.ss01" = 40;
-"@MMK_R_KO_Cheabkhasian-cy" = -20;
-"@MMK_R_KO_D" = 70;
-"@MMK_R_KO_Ef-cy.ss01" = -30;
-"@MMK_R_KO_El-cy.ss01" = -90;
-"@MMK_R_KO_Ge-cy.ss01" = 60;
-"@MMK_R_KO_Hardsign-cy" = 90;
-"@MMK_R_KO_Kabashkir-cy.ss01" = 90;
-"@MMK_R_KO_O" = -30;
-"@MMK_R_KO_P.ss01" = 50;
-"@MMK_R_KO_Pe-cy.ss01" = 60;
-"@MMK_R_KO_T.ss01" = 80;
-"@MMK_R_KO_Ustraight-cy" = 60;
-"@MMK_R_KO_X.ss01" = 20;
-"@MMK_R_KO_Ya-cy.ss01" = -20;
-"@MMK_R_KO_Yeru-cy" = -30;
-"@MMK_R_KO_Yusbig-cy.ss01" = 30;
-"@MMK_R_KO_Zhe-cy.ss01" = 60;
-"Reversedze-cy.ss01" = -20;
-};
-"@MMK_L_KO_Gestrokehook-cy" = {
-"@MMK_R_KO_A" = -30;
-"@MMK_R_KO_B.ss01" = 10;
-"@MMK_R_KO_Be-cy.ss01" = 50;
-"@MMK_R_KO_Cheabkhasian-cy" = -70;
-"@MMK_R_KO_D" = 80;
-"@MMK_R_KO_Ef-cy.ss01" = -50;
-"@MMK_R_KO_El-cy.ss01" = -120;
-"@MMK_R_KO_EnLeftHook-cy.ss01" = -20;
-"@MMK_R_KO_Ge-cy.ss01" = 60;
-"@MMK_R_KO_Hardsign-cy" = 80;
-"@MMK_R_KO_Kabashkir-cy.ss01" = 90;
-"@MMK_R_KO_O" = -50;
-"@MMK_R_KO_P.ss01" = 50;
-"@MMK_R_KO_Pe-cy.ss01" = 60;
-"@MMK_R_KO_Schwa-cy" = -10;
-"@MMK_R_KO_T.ss01" = 100;
-"@MMK_R_KO_Ustraight-cy" = 70;
-"@MMK_R_KO_V.ss01" = 20;
-"@MMK_R_KO_X.ss01" = 30;
-"@MMK_R_KO_Y.ss01" = 20;
-"@MMK_R_KO_Ya-cy.ss01" = -20;
-"@MMK_R_KO_Yat-cy" = 20;
-"@MMK_R_KO_Yeru-cy" = -20;
-"@MMK_R_KO_Yusbig-cy.ss01" = 30;
-"@MMK_R_KO_Zhe-cy.ss01" = 60;
-"Reversedze-cy.ss01" = -10;
 };
 "@MMK_L_KO_H" = {
 "@MMK_R_KO_ampersand" = 140;
@@ -141824,29 +142209,6 @@ idotless = 0;
 "@MMK_R_KO_yusbig-cy" = 30;
 "@MMK_R_KO_zedescender-cy" = 20;
 "enlefthook-cy" = 80;
-};
-"@MMK_L_KO_Hadescender-cy.ss01" = {
-"@MMK_R_KO_A" = -10;
-"@MMK_R_KO_Che-cy" = -20;
-"@MMK_R_KO_Cheabkhasian-cy" = -80;
-"@MMK_R_KO_D" = 20;
-"@MMK_R_KO_Ef-cy.ss01" = -20;
-"@MMK_R_KO_El-cy.ss01" = 60;
-"@MMK_R_KO_EnLeftHook-cy.ss01" = 40;
-"@MMK_R_KO_Ge-cy.ss01" = 20;
-"@MMK_R_KO_Hardsign-cy" = 30;
-"@MMK_R_KO_J.ss01" = -10;
-"@MMK_R_KO_Kabashkir-cy.ss01" = 40;
-"@MMK_R_KO_O" = -30;
-"@MMK_R_KO_Pe-cy.ss01" = 10;
-"@MMK_R_KO_Schwa-cy" = -20;
-"@MMK_R_KO_T.ss01" = 40;
-"@MMK_R_KO_Ustraight-cy" = 10;
-"@MMK_R_KO_X.ss01" = 100;
-"@MMK_R_KO_Ya-cy.ss01" = 40;
-"@MMK_R_KO_Yat-cy" = -20;
-"@MMK_R_KO_Yusbig-cy.ss01" = 50;
-"@MMK_R_KO_Zhe-cy.ss01" = 70;
 };
 "@MMK_L_KO_Hbar" = {
 "@MMK_R_KO_Bhook" = 20;
@@ -142243,50 +142605,6 @@ bullet = 140;
 "@MMK_R_KO_ze-cy" = 30;
 "enlefthook-cy" = 50;
 };
-"@MMK_L_KO_Kadescender-cy.ss01" = {
-"@MMK_R_KO_A" = -30;
-"@MMK_R_KO_B.ss01" = -10;
-"@MMK_R_KO_Be-cy.ss01" = -10;
-"@MMK_R_KO_Che-cy" = -50;
-"@MMK_R_KO_Cheabkhasian-cy" = -100;
-"@MMK_R_KO_E.ss01" = -10;
-"@MMK_R_KO_Ef-cy.ss01" = -40;
-"@MMK_R_KO_El-cy.ss01" = 20;
-"@MMK_R_KO_Ereversed-cy" = -40;
-"@MMK_R_KO_H.ss01" = -20;
-"@MMK_R_KO_J.ss01" = -40;
-"@MMK_R_KO_Kabashkir-cy.ss01" = -20;
-"@MMK_R_KO_O" = -40;
-"@MMK_R_KO_S" = -20;
-"@MMK_R_KO_Schwa-cy" = -60;
-"@MMK_R_KO_Ustraight-cy" = -30;
-"@MMK_R_KO_V.ss01" = -30;
-"@MMK_R_KO_X.ss01" = 60;
-"@MMK_R_KO_Y.ss01" = -20;
-"@MMK_R_KO_Yat-cy" = -50;
-"@MMK_R_KO_Yeru-cy" = -30;
-"@MMK_R_KO_Ze-cy" = -10;
-"@MMK_R_KO_Zhe-cy.ss01" = 20;
-"Reversedze-cy.ss01" = -30;
-};
-"@MMK_L_KO_Khook.ss01" = {
-"@MMK_R_KO_A" = -20;
-"@MMK_R_KO_Bhook" = 10;
-"@MMK_R_KO_E.ss01" = -10;
-"@MMK_R_KO_Eth" = -20;
-"@MMK_R_KO_F.ss01" = -25;
-"@MMK_R_KO_H.ss01" = -30;
-"@MMK_R_KO_J.ss01" = -20;
-"@MMK_R_KO_O" = -20;
-"@MMK_R_KO_P.ss01" = -10;
-"@MMK_R_KO_R.ss01" = -25;
-"@MMK_R_KO_Schwa-cy" = -30;
-"@MMK_R_KO_T.ss01" = -20;
-"@MMK_R_KO_V" = -35;
-"@MMK_R_KO_X.ss01" = -80;
-"@MMK_R_KO_Y.ss01" = -30;
-"@MMK_R_KO_Z.ss01" = 20;
-};
 "@MMK_L_KO_L" = {
 "@MMK_R_KO_ampersand" = 150;
 "@MMK_R_KO_at" = 130;
@@ -142633,24 +142951,6 @@ bullet = -50;
 "@MMK_R_KO_zedescender-cy" = -50;
 "Reversedze-cy.ss01" = -10;
 "enlefthook-cy" = -50;
-};
-"@MMK_L_KO_Pedescender-cy.ss01" = {
-"@MMK_R_KO_A" = -10;
-"@MMK_R_KO_Che-cy" = -30;
-"@MMK_R_KO_Cheabkhasian-cy" = -20;
-"@MMK_R_KO_Ef-cy.ss01" = -20;
-"@MMK_R_KO_Ereversed-cy" = -30;
-"@MMK_R_KO_J.ss01" = -30;
-"@MMK_R_KO_O" = -20;
-"@MMK_R_KO_S" = -30;
-"@MMK_R_KO_Schwa-cy" = -20;
-"@MMK_R_KO_Ustraight-cy" = -20;
-"@MMK_R_KO_Y.ss01" = -10;
-"@MMK_R_KO_Ya-cy.ss01" = -20;
-"@MMK_R_KO_Yat-cy" = -30;
-"@MMK_R_KO_Yeru-cy" = -10;
-"@MMK_R_KO_Yusbig-cy.ss01" = -20;
-"Reversedze-cy.ss01" = -20;
 };
 "@MMK_L_KO_Q" = {
 "@MMK_R_KO_a" = -50;
@@ -143399,9 +143699,6 @@ sacutedotaccent = 0;
 "Reversedze-cy.ss01" = -30;
 "enlefthook-cy" = -70;
 };
-"@MMK_L_KO_Ustraightstroke-cy" = {
-"@MMK_R_KO_A" = -35;
-};
 "@MMK_L_KO_V" = {
 "@MMK_R_KO_a" = -40;
 "@MMK_R_KO_ampersand" = 70;
@@ -143966,33 +144263,6 @@ bullet = 140;
 "@MMK_R_KO_ze-cy" = 30;
 "enlefthook-cy" = 40;
 };
-"@MMK_L_KO_Zhedescender-cy.ss01" = {
-"@MMK_R_KO_A" = -40;
-"@MMK_R_KO_B.ss01" = -20;
-"@MMK_R_KO_Che-cy" = -50;
-"@MMK_R_KO_Cheabkhasian-cy" = -120;
-"@MMK_R_KO_E.ss01" = -40;
-"@MMK_R_KO_Ef-cy.ss01" = -70;
-"@MMK_R_KO_El-cy.ss01" = 20;
-"@MMK_R_KO_Ereversed-cy" = -60;
-"@MMK_R_KO_H.ss01" = -30;
-"@MMK_R_KO_Hardsign-cy" = 10;
-"@MMK_R_KO_J.ss01" = -50;
-"@MMK_R_KO_K.ss01" = -20;
-"@MMK_R_KO_Kabashkir-cy.ss01" = 10;
-"@MMK_R_KO_O" = -70;
-"@MMK_R_KO_P.ss01" = -20;
-"@MMK_R_KO_S" = -20;
-"@MMK_R_KO_Schwa-cy" = -70;
-"@MMK_R_KO_V.ss01" = -40;
-"@MMK_R_KO_X.ss01" = 60;
-"@MMK_R_KO_Y.ss01" = -30;
-"@MMK_R_KO_Yat-cy" = -50;
-"@MMK_R_KO_Yeru-cy" = -60;
-"@MMK_R_KO_Ze-cy" = -30;
-"@MMK_R_KO_Zhe-cy.ss01" = 30;
-"Reversedze-cy.ss01" = -50;
-};
 "@MMK_L_KO_a" = {
 "@MMK_R_KO_cheabkhasian-cy" = -40;
 };
@@ -144023,9 +144293,15 @@ bullet = 140;
 "@MMK_R_KO_Y" = -130;
 "@MMK_R_KO_Y.ss01" = -20;
 "@MMK_R_KO_Z" = -30;
+"@MMK_R_KO_asterisk" = -150;
+"@MMK_R_KO_backslash" = -90;
 "@MMK_R_KO_cheabkhasian-cy" = -30;
 "@MMK_R_KO_el-cy" = -20;
+"@MMK_R_KO_hyphen" = 10;
 "@MMK_R_KO_one" = -20;
+"@MMK_R_KO_parenright" = 50;
+"@MMK_R_KO_period" = -10;
+"@MMK_R_KO_quotedblleft" = -70;
 "@MMK_R_KO_s" = -20;
 "@MMK_R_KO_seven" = -30;
 "@MMK_R_KO_yusbig-cy" = -10;
@@ -144054,19 +144330,36 @@ bullet = 140;
 "@MMK_R_KO_Z" = 50;
 "@MMK_R_KO_Z.ss01" = 20;
 "@MMK_R_KO_a" = -80;
+"@MMK_R_KO_ampersand" = -40;
+"@MMK_R_KO_asterisk" = -20;
+"@MMK_R_KO_at" = -60;
+"@MMK_R_KO_colon" = -50;
+"@MMK_R_KO_copyright" = 40;
+"@MMK_R_KO_dagger" = 50;
+"@MMK_R_KO_daggerdbl" = 50;
+"@MMK_R_KO_degree" = 50;
 "@MMK_R_KO_eight" = -20;
 "@MMK_R_KO_el-cy" = -80;
+"@MMK_R_KO_exclam" = -50;
+"@MMK_R_KO_exclamdown" = -60;
 "@MMK_R_KO_five" = 20;
 "@MMK_R_KO_four" = -60;
 "@MMK_R_KO_hbar" = 30;
+"@MMK_R_KO_hyphen" = -50;
 "@MMK_R_KO_j" = -10;
 "@MMK_R_KO_n" = -30;
 "@MMK_R_KO_o" = -70;
 "@MMK_R_KO_one" = 10;
+"@MMK_R_KO_percent" = 50;
+"@MMK_R_KO_period" = -90;
+"@MMK_R_KO_questiondown" = -70;
+"@MMK_R_KO_quotedblleft" = 20;
 "@MMK_R_KO_seven" = 10;
 "@MMK_R_KO_six" = -40;
+"@MMK_R_KO_slash" = -100;
 "@MMK_R_KO_t.ss01" = 20;
 "@MMK_R_KO_three" = -10;
+"@MMK_R_KO_trademark" = 60;
 "@MMK_R_KO_u" = -30;
 "@MMK_R_KO_x" = -50;
 "@MMK_R_KO_ya-cy.fina" = -60;
@@ -144075,6 +144368,8 @@ bullet = 140;
 "@MMK_R_KO_z.fina" = -20;
 "@MMK_R_KO_ze-cy" = -20;
 "@MMK_R_KO_zero" = -30;
+bullet = -50;
+paragraph = 10;
 };
 "@MMK_L_KO_at" = {
 "@MMK_R_KO_E.ss01" = 30;
@@ -144083,32 +144378,25 @@ bullet = 140;
 "@MMK_R_KO_T.ss01" = -50;
 "@MMK_R_KO_V" = -10;
 "@MMK_R_KO_X.ss01" = 20;
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_backslash" = -70;
 "@MMK_R_KO_cheabkhasian-cy" = -20;
 "@MMK_R_KO_el-cy" = -10;
+"@MMK_R_KO_hyphen" = 10;
 "@MMK_R_KO_j" = 80;
 "@MMK_R_KO_p" = 20;
+"@MMK_R_KO_questiondown" = 20;
+"@MMK_R_KO_quotedblleft" = -50;
 "@MMK_R_KO_t" = 30;
 "@MMK_R_KO_t.ss01" = 20;
 "@MMK_R_KO_ya-cy.fina" = -10;
 "@MMK_R_KO_yat-cy" = 10;
+bullet = 20;
 };
 "@MMK_L_KO_b" = {
 "@MMK_R_KO_edieresis-cy" = -20;
 "@MMK_R_KO_el-cy" = -20;
 "@MMK_R_KO_yusbig-cy" = -20;
-};
-"@MMK_L_KO_b.fina" = {
-"@MMK_R_KO_cheabkhasian-cy" = -20;
-"@MMK_R_KO_ereversed-cy" = -50;
-"@MMK_R_KO_ge-cy" = -20;
-"@MMK_R_KO_kabashkir-cy" = -10;
-"@MMK_R_KO_period" = -30;
-"@MMK_R_KO_s" = -20;
-"@MMK_R_KO_schwa-cy" = -35;
-"@MMK_R_KO_x" = -20;
-"@MMK_R_KO_z.ss01" = -50;
-"@MMK_R_KO_ze-cy" = -50;
-"@MMK_R_KO_zedescender-cy" = -40;
 };
 "@MMK_L_KO_backslash" = {
 "@MMK_R_KO_Bhook" = -50;
@@ -144127,15 +144415,20 @@ bullet = 140;
 "@MMK_R_KO_Y.ss01" = -20;
 "@MMK_R_KO_Z" = 30;
 "@MMK_R_KO_Z.ss01" = 30;
+"@MMK_R_KO_asterisk" = -50;
 "@MMK_R_KO_backslash" = -200;
+"@MMK_R_KO_braceright" = 50;
 "@MMK_R_KO_che-cy" = 30;
 "@MMK_R_KO_l" = -10;
 "@MMK_R_KO_one" = -20;
 "@MMK_R_KO_p" = 30;
+"@MMK_R_KO_parenright" = 70;
+"@MMK_R_KO_quotedblleft" = -50;
 "@MMK_R_KO_seven" = -20;
 "@MMK_R_KO_two" = 10;
 "@MMK_R_KO_yusbig-cy" = 20;
 "enlefthook-cy.fina" = 30;
+paragraph = -60;
 };
 "@MMK_L_KO_be-cy" = {
 "@MMK_R_KO_edieresis-cy" = -20;
@@ -144174,14 +144467,25 @@ bullet = 140;
 "@MMK_R_KO_X" = 20;
 "@MMK_R_KO_X.ss01" = 50;
 "@MMK_R_KO_Z.ss01" = 20;
+"@MMK_R_KO_backslash" = 50;
+"@MMK_R_KO_braceright" = 70;
 "@MMK_R_KO_cheabkhasian-cy" = -30;
+"@MMK_R_KO_exclamdown" = 30;
 "@MMK_R_KO_five" = -20;
 "@MMK_R_KO_four" = -40;
+"@MMK_R_KO_guillemetleft" = -20;
 "@MMK_R_KO_j" = 80;
 "@MMK_R_KO_o" = -30;
 "@MMK_R_KO_one" = -20;
 "@MMK_R_KO_p" = 100;
+"@MMK_R_KO_parenright" = 100;
+"@MMK_R_KO_questiondown" = 70;
+"@MMK_R_KO_quotedblleft" = 20;
 "@MMK_R_KO_seven" = -20;
+"@MMK_R_KO_trademark" = 40;
+};
+"@MMK_L_KO_braceright" = {
+"@MMK_R_KO_period" = -50;
 };
 "@MMK_L_KO_c" = {
 "@MMK_R_KO_cheabkhasian-cy" = -10;
@@ -144267,9 +144571,6 @@ bullet = 20;
 "@MMK_R_KO_ze-cy" = -70;
 bullet = -20;
 };
-"@MMK_L_KO_chedieresis-cy" = {
-"@MMK_R_KO_yat-cy" = 10;
-};
 "@MMK_L_KO_colon" = {
 "@MMK_R_KO_Eth" = 20;
 "@MMK_R_KO_J" = -30;
@@ -144281,15 +144582,24 @@ bullet = -20;
 "@MMK_R_KO_V" = -30;
 "@MMK_R_KO_X.ss01" = 40;
 "@MMK_R_KO_Y" = -60;
+"@MMK_R_KO_asterisk" = -90;
+"@MMK_R_KO_backslash" = -80;
+"@MMK_R_KO_braceright" = 30;
 "@MMK_R_KO_che-cy" = 10;
-"@MMK_R_KO_el-cy.fina" = 20;
+"@MMK_R_KO_dagger" = -70;
+"@MMK_R_KO_daggerdbl" = -30;
+"@MMK_R_KO_degree" = -60;
 "@MMK_R_KO_one" = -20;
 "@MMK_R_KO_p" = 20;
+"@MMK_R_KO_parenright" = 80;
+"@MMK_R_KO_percent" = -10;
+"@MMK_R_KO_quotedblleft" = -50;
 "@MMK_R_KO_s" = 20;
 "@MMK_R_KO_seven" = -20;
 "@MMK_R_KO_t" = 20;
 "@MMK_R_KO_t.ss01" = 20;
 "@MMK_R_KO_ustraight-cy.fina" = -20;
+paragraph = -50;
 };
 "@MMK_L_KO_colonsign" = {
 "@MMK_R_KO_zero" = -10;
@@ -144318,13 +144628,41 @@ bullet = -20;
 "@MMK_R_KO_cheabkhasian-cy" = -50;
 "@MMK_R_KO_dje-cy" = 20;
 "@MMK_R_KO_el-cy" = -100;
+"@MMK_R_KO_exclam" = -50;
+"@MMK_R_KO_exclamdown" = -70;
 "@MMK_R_KO_four" = -40;
+"@MMK_R_KO_hyphen" = -70;
+"@MMK_R_KO_period" = -70;
+"@MMK_R_KO_questiondown" = -70;
 "@MMK_R_KO_s" = -40;
 "@MMK_R_KO_seven" = 30;
 "@MMK_R_KO_t.ss01" = 20;
 "@MMK_R_KO_ya-cy.fina" = -50;
 "@MMK_R_KO_yat-cy" = 20;
 "@MMK_R_KO_yusbig-cy" = -50;
+bullet = -70;
+};
+"@MMK_L_KO_dagger" = {
+"@MMK_R_KO_colon" = -70;
+"@MMK_R_KO_exclam" = -70;
+"@MMK_R_KO_exclamdown" = -70;
+"@MMK_R_KO_hyphen" = -70;
+"@MMK_R_KO_parenright" = -40;
+"@MMK_R_KO_period" = -70;
+"@MMK_R_KO_questiondown" = -80;
+"@MMK_R_KO_slash" = -100;
+bullet = -70;
+};
+"@MMK_L_KO_daggerdbl" = {
+"@MMK_R_KO_colon" = -30;
+"@MMK_R_KO_exclam" = -50;
+"@MMK_R_KO_exclamdown" = -40;
+"@MMK_R_KO_hyphen" = -30;
+"@MMK_R_KO_parenright" = -40;
+"@MMK_R_KO_period" = -70;
+"@MMK_R_KO_questiondown" = -60;
+"@MMK_R_KO_slash" = -70;
+bullet = -30;
 };
 "@MMK_L_KO_dcaron.fina" = {
 "@MMK_R_KO_ampersand" = 90;
@@ -144351,13 +144689,21 @@ bullet = -20;
 "@MMK_R_KO_quotedblleft" = 70;
 };
 "@MMK_L_KO_degree" = {
+"@MMK_R_KO_colon" = -50;
 "@MMK_R_KO_eight" = -40;
+"@MMK_R_KO_exclam" = -60;
+"@MMK_R_KO_exclamdown" = -70;
 "@MMK_R_KO_four" = -50;
+"@MMK_R_KO_hyphen" = -70;
 "@MMK_R_KO_nine" = -30;
+"@MMK_R_KO_period" = -70;
+"@MMK_R_KO_questiondown" = -70;
 "@MMK_R_KO_six" = -60;
+"@MMK_R_KO_slash" = -100;
 "@MMK_R_KO_three" = -30;
 "@MMK_R_KO_two" = -30;
 "@MMK_R_KO_zero" = -30;
+bullet = -70;
 };
 "@MMK_L_KO_dhook.alt1" = {
 "@MMK_R_KO_t" = 75;
@@ -144384,11 +144730,15 @@ bullet = -20;
 bullet = -160;
 };
 "@MMK_L_KO_dollar" = {
+"@MMK_R_KO_asterisk" = -50;
+"@MMK_R_KO_colon" = -10;
 "@MMK_R_KO_eight" = -20;
+"@MMK_R_KO_exclamdown" = -20;
 "@MMK_R_KO_five" = -30;
 "@MMK_R_KO_four" = -30;
 "@MMK_R_KO_nine" = -20;
 "@MMK_R_KO_one" = -30;
+"@MMK_R_KO_period" = -20;
 "@MMK_R_KO_seven" = -30;
 "@MMK_R_KO_six" = -30;
 "@MMK_R_KO_three" = -20;
@@ -144475,12 +144825,6 @@ paragraph = -100;
 "@MMK_R_KO_ze-cy" = -50;
 bullet = -10;
 };
-"@MMK_L_KO_eltail-cy.fina" = {
-"@MMK_R_KO_kabashkir-cy" = -40;
-"@MMK_R_KO_period" = 40;
-"@MMK_R_KO_z.ss01" = -40;
-"@MMK_R_KO_ze-cy" = -30;
-};
 "@MMK_L_KO_eng.fina" = {
 "@MMK_R_KO_asterisk" = -80;
 "@MMK_R_KO_backslash" = -100;
@@ -144525,15 +144869,6 @@ bullet = 50;
 "@MMK_R_KO_el-cy" = -20;
 "@MMK_R_KO_yusbig-cy" = -20;
 };
-"@MMK_L_KO_ereversed-cy.fina" = {
-"@MMK_R_KO_ereversed-cy" = -40;
-"@MMK_R_KO_ge-cy" = -20;
-"@MMK_R_KO_s" = -10;
-"@MMK_R_KO_x" = -10;
-"@MMK_R_KO_z.ss01" = -60;
-"@MMK_R_KO_ze-cy" = -50;
-"@MMK_R_KO_zedescender-cy" = -40;
-};
 "@MMK_L_KO_ertick.fina" = {
 "@MMK_R_KO_asterisk" = -80;
 "@MMK_R_KO_backslash" = -120;
@@ -144567,6 +144902,7 @@ bullet = 20;
 "@MMK_R_KO_z" = -15;
 };
 "@MMK_L_KO_euro" = {
+"@MMK_R_KO_asterisk" = -50;
 "@MMK_R_KO_four" = -20;
 "@MMK_R_KO_nine" = -10;
 "@MMK_R_KO_seven" = -10;
@@ -144586,22 +144922,27 @@ bullet = 20;
 "@MMK_R_KO_X" = 40;
 "@MMK_R_KO_Y" = 20;
 "@MMK_R_KO_a" = -40;
-"@MMK_R_KO_c" = -20;
+"@MMK_R_KO_at" = -20;
 "@MMK_R_KO_che-cy" = -40;
 "@MMK_R_KO_che-cy.ss03" = -20;
 "@MMK_R_KO_cheabkhasian-cy" = -50;
+"@MMK_R_KO_colon" = -50;
+"@MMK_R_KO_copyright" = 20;
 "@MMK_R_KO_el-cy" = -40;
-"@MMK_R_KO_el-cy.fina" = -10;
 "@MMK_R_KO_ereversed-cy" = -30;
+"@MMK_R_KO_exclam" = -20;
+"@MMK_R_KO_exclamdown" = -20;
 "@MMK_R_KO_f" = -30;
 "@MMK_R_KO_four" = -10;
-"@MMK_R_KO_g" = -30;
 "@MMK_R_KO_ge-cy" = -30;
 "@MMK_R_KO_gestroke-cy" = -30;
+"@MMK_R_KO_guillemetleft" = -50;
+"@MMK_R_KO_guillemetright" = -30;
 "@MMK_R_KO_j" = -20;
 "@MMK_R_KO_n" = -30;
 "@MMK_R_KO_o" = -40;
-"@MMK_R_KO_o.fina" = -20;
+"@MMK_R_KO_period" = -70;
+"@MMK_R_KO_questiondown" = -40;
 "@MMK_R_KO_s" = -20;
 "@MMK_R_KO_u" = -30;
 "@MMK_R_KO_ustraight-cy.fina" = -20;
@@ -144610,7 +144951,9 @@ bullet = 20;
 "@MMK_R_KO_ya-cy.fina" = -30;
 "@MMK_R_KO_yeru-cy" = -10;
 "@MMK_R_KO_ze-cy" = -40;
+bullet = -20;
 "enlefthook-cy.fina" = -30;
+manat = -10;
 };
 "@MMK_L_KO_exclamdown" = {
 "@MMK_R_KO_B" = -40;
@@ -144627,6 +144970,15 @@ bullet = 20;
 "@MMK_R_KO_Y" = -50;
 "@MMK_R_KO_Z" = -30;
 "@MMK_R_KO_a" = -30;
+"@MMK_R_KO_asterisk" = -80;
+"@MMK_R_KO_backslash" = -40;
+"@MMK_R_KO_braceright" = -30;
+"@MMK_R_KO_copyright" = -70;
+"@MMK_R_KO_dagger" = -70;
+"@MMK_R_KO_daggerdbl" = -40;
+"@MMK_R_KO_degree" = -70;
+"@MMK_R_KO_exclam" = -20;
+"@MMK_R_KO_exclamdown" = -20;
 "@MMK_R_KO_f" = -20;
 "@MMK_R_KO_four" = -20;
 "@MMK_R_KO_h" = -10;
@@ -144637,12 +144989,20 @@ bullet = 20;
 "@MMK_R_KO_n" = -20;
 "@MMK_R_KO_o" = -30;
 "@MMK_R_KO_p" = 20;
+"@MMK_R_KO_percent" = -20;
+"@MMK_R_KO_period" = -60;
+"@MMK_R_KO_question" = -10;
+"@MMK_R_KO_questiondown" = -40;
+"@MMK_R_KO_quotedblleft" = -70;
 "@MMK_R_KO_s" = -30;
 "@MMK_R_KO_seven" = -30;
 "@MMK_R_KO_t" = 10;
 "@MMK_R_KO_thorn" = -10;
+"@MMK_R_KO_tugrik" = -10;
 "@MMK_R_KO_u" = -20;
 "@MMK_R_KO_v" = -20;
+manat = -10;
+paragraph = -70;
 };
 "@MMK_L_KO_f" = {
 "@MMK_R_KO_ampersand" = 130;
@@ -144693,6 +145053,10 @@ bullet = 140;
 "@MMK_R_KO_won" = -30;
 "@MMK_R_KO_zero" = -15;
 paragraph = -90;
+};
+"@MMK_L_KO_florin" = {
+"@MMK_R_KO_period" = -30;
+"@MMK_R_KO_question" = 20;
 };
 "@MMK_L_KO_four" = {
 "@MMK_R_KO_asterisk" = -140;
@@ -144775,7 +145139,6 @@ bullet = -10;
 "@MMK_R_KO_b" = 20;
 "@MMK_R_KO_backslash" = -30;
 "@MMK_R_KO_be-cy" = -50;
-"@MMK_R_KO_c" = -30;
 "@MMK_R_KO_cheabkhasian-cy" = -120;
 "@MMK_R_KO_colon" = -30;
 "@MMK_R_KO_copyright" = 20;
@@ -144809,21 +145172,45 @@ bullet = -60;
 "enlefthook-cy" = -30;
 };
 "@MMK_L_KO_guarani" = {
+"@MMK_R_KO_asterisk" = -80;
+"@MMK_R_KO_braceright" = 40;
 "@MMK_R_KO_one" = -40;
+"@MMK_R_KO_parenright" = 70;
 "@MMK_R_KO_seven" = -30;
 };
 "@MMK_L_KO_guillemetleft" = {
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_backslash" = -70;
 "@MMK_R_KO_che-cy" = 30;
 "@MMK_R_KO_cheabkhasian-cy" = -40;
+"@MMK_R_KO_degree" = -40;
+"@MMK_R_KO_guillemetleft" = 20;
+"@MMK_R_KO_guillemetright" = 40;
 "@MMK_R_KO_one" = -20;
 "@MMK_R_KO_p" = 20;
+"@MMK_R_KO_parenright" = 50;
+"@MMK_R_KO_percent" = -20;
+"@MMK_R_KO_quotedblleft" = -50;
 "@MMK_R_KO_s" = 30;
 "@MMK_R_KO_seven" = -30;
+paragraph = -70;
 };
 "@MMK_L_KO_guillemetright" = {
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_backslash" = -70;
+"@MMK_R_KO_braceright" = -20;
+"@MMK_R_KO_exclam" = -20;
+"@MMK_R_KO_guillemetleft" = 20;
+"@MMK_R_KO_guillemetright" = 20;
+"@MMK_R_KO_hyphen" = 20;
 "@MMK_R_KO_one" = -40;
+"@MMK_R_KO_percent" = -40;
+"@MMK_R_KO_period" = -20;
+"@MMK_R_KO_questiondown" = -30;
 "@MMK_R_KO_seven" = -50;
 "@MMK_R_KO_ustraight-cy.fina" = -20;
+bullet = 20;
+paragraph = -70;
 };
 "@MMK_L_KO_haabkhasian-cy" = {
 "@MMK_R_KO_cheabkhasian-cy" = -30;
@@ -144852,8 +145239,9 @@ bullet = -60;
 "enlefthook-cy" = 30;
 };
 "@MMK_L_KO_hryvnia" = {
+"@MMK_R_KO_asterisk" = -70;
 "@MMK_R_KO_one" = -30;
-"@MMK_R_KO_seven" = -40;
+"@MMK_R_KO_seven" = -30;
 "@MMK_R_KO_two" = -20;
 };
 "@MMK_L_KO_hyphen" = {
@@ -144868,11 +145256,25 @@ bullet = -60;
 "@MMK_R_KO_X.ss01" = -40;
 "@MMK_R_KO_Y" = -100;
 "@MMK_R_KO_Z" = -40;
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_backslash" = -50;
+"@MMK_R_KO_colon" = -20;
+"@MMK_R_KO_copyright" = -70;
+"@MMK_R_KO_dagger" = -70;
+"@MMK_R_KO_daggerdbl" = -30;
+"@MMK_R_KO_degree" = -70;
 "@MMK_R_KO_el-cy" = -60;
+"@MMK_R_KO_exclamdown" = -25;
+"@MMK_R_KO_guillemetleft" = 20;
 "@MMK_R_KO_one" = -20;
+"@MMK_R_KO_percent" = -40;
+"@MMK_R_KO_period" = -30;
+"@MMK_R_KO_questiondown" = -70;
+"@MMK_R_KO_quotedblleft" = -70;
 "@MMK_R_KO_s" = -30;
 "@MMK_R_KO_seven" = -40;
 "@MMK_R_KO_ya-cy.fina" = -40;
+paragraph = -70;
 };
 "@MMK_L_KO_i" = {
 "@MMK_R_KO_cheabkhasian-cy" = -50;
@@ -144889,9 +145291,6 @@ bullet = -60;
 "@MMK_R_KO_trademark" = 30;
 "@MMK_R_KO_z.ss01" = -45;
 "@MMK_R_KO_ze-cy" = -35;
-};
-"@MMK_L_KO_i_j.loclNLD" = {
-"@MMK_R_KO_j" = 20;
 };
 "@MMK_L_KO_izhitsa-cy" = {
 "@MMK_R_KO_a" = -10;
@@ -144959,12 +145358,6 @@ bullet = 60;
 "@MMK_R_KO_yusbig-cy" = 10;
 "enlefthook-cy" = 30;
 };
-"@MMK_L_KO_kadescender-cy.fina" = {
-"@MMK_R_KO_asterisk" = -80;
-"@MMK_R_KO_kabashkir-cy" = -20;
-"@MMK_R_KO_z.ss01" = -80;
-"@MMK_R_KO_ze-cy" = -70;
-};
 "@MMK_L_KO_l" = {
 "@MMK_R_KO_x" = -10;
 };
@@ -144999,11 +145392,16 @@ bullet = 60;
 bullet = 120;
 };
 "@MMK_L_KO_liraTurkish" = {
+"@MMK_R_KO_asterisk" = -70;
 "@MMK_R_KO_five" = -10;
+"@MMK_R_KO_hyphen" = -20;
 "@MMK_R_KO_one" = -50;
 "@MMK_R_KO_seven" = -50;
 "@MMK_R_KO_three" = -10;
 "@MMK_R_KO_two" = -10;
+};
+"@MMK_L_KO_micro" = {
+"@MMK_R_KO_period" = 130;
 };
 "@MMK_L_KO_n" = {
 "@MMK_R_KO_cheabkhasian-cy" = -50;
@@ -145027,6 +145425,7 @@ bullet = 120;
 "@MMK_R_KO_ze-cy" = -60;
 };
 "@MMK_L_KO_naira" = {
+"@MMK_R_KO_asterisk" = -70;
 "@MMK_R_KO_five" = -10;
 "@MMK_R_KO_one" = -40;
 "@MMK_R_KO_seven" = -30;
@@ -145059,6 +145458,7 @@ paragraph = -100;
 };
 "@MMK_L_KO_numero" = {
 "@MMK_R_KO_four" = -10;
+"@MMK_R_KO_period" = -70;
 };
 "@MMK_L_KO_o" = {
 "@MMK_R_KO_edieresis-cy" = -20;
@@ -145149,11 +145549,6 @@ peseta = -10;
 "@MMK_R_KO_ge-cy" = -10;
 "@MMK_R_KO_schwa-cy" = -15;
 };
-"@MMK_L_KO_p.fina" = {
-"@MMK_R_KO_kabashkir-cy" = -10;
-"@MMK_R_KO_z.ss01" = -40;
-"@MMK_R_KO_ze-cy" = -40;
-};
 "@MMK_L_KO_palochka-cy" = {
 "@MMK_R_KO_asterisk" = 20;
 "@MMK_R_KO_b" = 10;
@@ -145189,27 +145584,51 @@ peseta = -10;
 "@MMK_R_KO_Y" = 30;
 "@MMK_R_KO_Z.ss01" = 80;
 "@MMK_R_KO_a" = -40;
+"@MMK_R_KO_asterisk" = 30;
+"@MMK_R_KO_backslash" = 70;
+"@MMK_R_KO_braceright" = 100;
 "@MMK_R_KO_che-cy" = -40;
 "@MMK_R_KO_che-cy.ss03" = -60;
 "@MMK_R_KO_cheabkhasian-cy" = -50;
+"@MMK_R_KO_copyright" = 70;
+"@MMK_R_KO_degree" = 50;
 "@MMK_R_KO_eight" = -20;
 "@MMK_R_KO_five" = -20;
 "@MMK_R_KO_four" = -30;
+"@MMK_R_KO_guillemetleft" = -50;
 "@MMK_R_KO_o" = -60;
 "@MMK_R_KO_one" = -30;
 "@MMK_R_KO_p" = 40;
+"@MMK_R_KO_parenright" = 60;
+"@MMK_R_KO_quotedblleft" = 50;
 "@MMK_R_KO_seven" = -30;
 "@MMK_R_KO_six" = -30;
 "@MMK_R_KO_t" = -30;
 "@MMK_R_KO_three" = -20;
+"@MMK_R_KO_trademark" = 100;
 "@MMK_R_KO_u" = -30;
 "@MMK_R_KO_ustraight-cy.fina" = -50;
 "@MMK_R_KO_v" = -30;
 "@MMK_R_KO_yeru-cy" = -30;
 "@MMK_R_KO_zero" = -40;
 };
+"@MMK_L_KO_parenright" = {
+"@MMK_R_KO_period" = -40;
+};
 "@MMK_L_KO_percent" = {
+"@MMK_R_KO_asterisk" = -90;
+"@MMK_R_KO_backslash" = -70;
+"@MMK_R_KO_braceright" = 30;
+"@MMK_R_KO_colon" = 10;
+"@MMK_R_KO_exclamdown" = 20;
+"@MMK_R_KO_guillemetleft" = 40;
+"@MMK_R_KO_guillemetright" = 30;
+"@MMK_R_KO_hyphen" = 30;
 "@MMK_R_KO_one" = -30;
+"@MMK_R_KO_parenright" = 60;
+"@MMK_R_KO_questiondown" = 30;
+"@MMK_R_KO_slash" = 30;
+bullet = 40;
 };
 "@MMK_L_KO_period" = {
 "@MMK_R_KO_A" = -30;
@@ -145238,31 +145657,49 @@ peseta = -10;
 "@MMK_R_KO_Y" = -100;
 "@MMK_R_KO_Z.ss01" = 20;
 "@MMK_R_KO_a" = -10;
+"@MMK_R_KO_asterisk" = -90;
+"@MMK_R_KO_backslash" = -80;
 "@MMK_R_KO_be-cy" = -20;
+"@MMK_R_KO_braceleft" = -50;
+"@MMK_R_KO_braceright" = 30;
 "@MMK_R_KO_che-cy" = -10;
 "@MMK_R_KO_che-cy.ss03" = -50;
 "@MMK_R_KO_cheabkhasian-cy" = -50;
+"@MMK_R_KO_copyright" = -70;
+"@MMK_R_KO_dagger" = -70;
+"@MMK_R_KO_daggerdbl" = -70;
+"@MMK_R_KO_degree" = -70;
 "@MMK_R_KO_el-cy" = 20;
+"@MMK_R_KO_exclam" = 10;
 "@MMK_R_KO_f" = -20;
 "@MMK_R_KO_four" = -30;
+"@MMK_R_KO_guillemetleft" = -20;
 "@MMK_R_KO_h" = -10;
 "@MMK_R_KO_hardsign-cy" = -40;
 "@MMK_R_KO_hbar" = -10;
+"@MMK_R_KO_hyphen" = -30;
 "@MMK_R_KO_kabashkir-cy" = -30;
 "@MMK_R_KO_l" = -60;
 "@MMK_R_KO_ldot" = -30;
 "@MMK_R_KO_o" = -20;
 "@MMK_R_KO_one" = -50;
 "@MMK_R_KO_p" = 50;
+"@MMK_R_KO_parenright" = 80;
+"@MMK_R_KO_percent" = -70;
 "@MMK_R_KO_ps" = -20;
+"@MMK_R_KO_quotedblleft" = -70;
 "@MMK_R_KO_s" = 20;
 "@MMK_R_KO_seven" = -40;
 "@MMK_R_KO_six" = -10;
 "@MMK_R_KO_t" = -60;
 "@MMK_R_KO_t.ss01" = -20;
+"@MMK_R_KO_tenge" = -40;
+"@MMK_R_KO_trademark" = -70;
+"@MMK_R_KO_tugrik" = -40;
 "@MMK_R_KO_u" = -10;
 "@MMK_R_KO_ustraight-cy.fina" = -50;
 "@MMK_R_KO_v" = -20;
+"@MMK_R_KO_won" = -20;
 "@MMK_R_KO_x" = 30;
 "@MMK_R_KO_ya-cy.fina" = 30;
 "@MMK_R_KO_yeru-cy" = -20;
@@ -145271,12 +145708,22 @@ peseta = -10;
 "@MMK_R_KO_ze-cy" = -10;
 "@MMK_R_KO_zero" = -30;
 "enlefthook-cy.fina" = -20;
+paragraph = -80;
+};
+"@MMK_L_KO_periodcentered.loclCAT" = {
+"@MMK_R_KO_colon" = -20;
+};
+"@MMK_L_KO_periodcentered.loclCAT.case" = {
+"@MMK_R_KO_colon" = -20;
 };
 "@MMK_L_KO_peso" = {
+"@MMK_R_KO_asterisk" = -90;
 "@MMK_R_KO_eight" = -10;
+"@MMK_R_KO_exclam" = -10;
 "@MMK_R_KO_five" = -15;
 "@MMK_R_KO_four" = -30;
 "@MMK_R_KO_one" = -10;
+"@MMK_R_KO_period" = -70;
 "@MMK_R_KO_seven" = -20;
 "@MMK_R_KO_three" = -10;
 "@MMK_R_KO_two" = -20;
@@ -145325,16 +145772,33 @@ peseta = -10;
 "@MMK_R_KO_Y" = 70;
 "@MMK_R_KO_Z" = 40;
 "@MMK_R_KO_a" = -110;
+"@MMK_R_KO_ampersand" = -30;
+"@MMK_R_KO_at" = -40;
+"@MMK_R_KO_colon" = -60;
+"@MMK_R_KO_copyright" = 40;
+"@MMK_R_KO_degree" = 30;
+"@MMK_R_KO_exclam" = -30;
+"@MMK_R_KO_exclamdown" = -70;
 "@MMK_R_KO_f" = -30;
+"@MMK_R_KO_guillemetleft" = -80;
+"@MMK_R_KO_guillemetright" = -60;
+"@MMK_R_KO_hyphen" = -50;
 "@MMK_R_KO_js" = 10;
 "@MMK_R_KO_n" = -50;
 "@MMK_R_KO_o" = -90;
 "@MMK_R_KO_p" = -50;
+"@MMK_R_KO_percent" = 60;
+"@MMK_R_KO_period" = -155;
 "@MMK_R_KO_ps" = -60;
+"@MMK_R_KO_questiondown" = -90;
 "@MMK_R_KO_s" = -80;
+"@MMK_R_KO_slash" = -50;
+"@MMK_R_KO_trademark" = 40;
 "@MMK_R_KO_u" = -70;
 "@MMK_R_KO_v" = -70;
 "@MMK_R_KO_z.fina" = -40;
+bullet = -70;
+manat = -20;
 };
 "@MMK_L_KO_questiondown" = {
 "@MMK_R_KO_A" = -20;
@@ -145355,16 +145819,30 @@ peseta = -10;
 "@MMK_R_KO_Y" = -60;
 "@MMK_R_KO_Y.ss01" = -60;
 "@MMK_R_KO_a" = -70;
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_at" = -30;
+"@MMK_R_KO_backslash" = -70;
+"@MMK_R_KO_braceright" = -20;
+"@MMK_R_KO_colon" = -20;
+"@MMK_R_KO_copyright" = -70;
+"@MMK_R_KO_dagger" = -20;
+"@MMK_R_KO_degree" = -70;
 "@MMK_R_KO_f" = -70;
 "@MMK_R_KO_h" = -50;
 "@MMK_R_KO_hbar" = -50;
+"@MMK_R_KO_hyphen" = 20;
 "@MMK_R_KO_j" = 150;
 "@MMK_R_KO_js" = -20;
 "@MMK_R_KO_l" = -50;
 "@MMK_R_KO_n" = -60;
 "@MMK_R_KO_o" = -60;
 "@MMK_R_KO_p" = 60;
+"@MMK_R_KO_percent" = -30;
+"@MMK_R_KO_period" = -65;
 "@MMK_R_KO_ps" = -50;
+"@MMK_R_KO_question" = -10;
+"@MMK_R_KO_questiondown" = 30;
+"@MMK_R_KO_quotedblleft" = -70;
 "@MMK_R_KO_s" = -60;
 "@MMK_R_KO_t" = -20;
 "@MMK_R_KO_thorn" = -40;
@@ -145373,6 +145851,8 @@ peseta = -10;
 "@MMK_R_KO_x" = -60;
 "@MMK_R_KO_z.fina" = -40;
 "@MMK_R_KO_z.ss01" = -20;
+bullet = 20;
+paragraph = -80;
 };
 "@MMK_L_KO_quotedblleft" = {
 "@MMK_R_KO_A" = -60;
@@ -145399,22 +145879,43 @@ peseta = -10;
 "@MMK_R_KO_Z" = 40;
 "@MMK_R_KO_Z.ss01" = 40;
 "@MMK_R_KO_a" = -40;
+"@MMK_R_KO_asterisk" = 20;
+"@MMK_R_KO_at" = -50;
+"@MMK_R_KO_backslash" = 50;
+"@MMK_R_KO_braceright" = 40;
 "@MMK_R_KO_cheabkhasian-cy" = -60;
+"@MMK_R_KO_colon" = -50;
+"@MMK_R_KO_copyright" = 30;
+"@MMK_R_KO_dagger" = 40;
+"@MMK_R_KO_daggerdbl" = 40;
+"@MMK_R_KO_degree" = 20;
 "@MMK_R_KO_dje-cy" = 20;
 "@MMK_R_KO_eight" = -30;
 "@MMK_R_KO_el-cy" = -60;
+"@MMK_R_KO_exclam" = -60;
+"@MMK_R_KO_exclamdown" = -70;
 "@MMK_R_KO_four" = -30;
 "@MMK_R_KO_ge-cy" = -40;
 "@MMK_R_KO_hbar" = 30;
+"@MMK_R_KO_hyphen" = -70;
 "@MMK_R_KO_js" = 30;
 "@MMK_R_KO_l" = 0;
 "@MMK_R_KO_n" = -20;
 "@MMK_R_KO_nine" = -10;
 "@MMK_R_KO_o" = -40;
+"@MMK_R_KO_parenright" = 10;
+"@MMK_R_KO_percent" = 60;
+"@MMK_R_KO_period" = -70;
+"@MMK_R_KO_questiondown" = -70;
+"@MMK_R_KO_quotedblleft" = 50;
 "@MMK_R_KO_six" = -30;
+"@MMK_R_KO_slash" = -100;
+"@MMK_R_KO_trademark" = 30;
 "@MMK_R_KO_x" = -40;
 "@MMK_R_KO_ya-cy.fina" = -60;
 "@MMK_R_KO_yusbig-cy" = -60;
+bullet = -70;
+paragraph = 30;
 };
 "@MMK_L_KO_r" = {
 "@MMK_R_KO_s" = -35;
@@ -145454,17 +145955,21 @@ peseta = -10;
 "@MMK_R_KO_ze-cy" = -10;
 };
 "@MMK_L_KO_ruble" = {
+"@MMK_R_KO_asterisk" = -70;
 "@MMK_R_KO_eight" = -20;
 "@MMK_R_KO_five" = -20;
 "@MMK_R_KO_four" = -30;
 "@MMK_R_KO_one" = -20;
+"@MMK_R_KO_period" = -70;
 "@MMK_R_KO_seven" = -30;
 "@MMK_R_KO_three" = -20;
 "@MMK_R_KO_two" = -20;
 };
 "@MMK_L_KO_rupeeIndian" = {
+"@MMK_R_KO_braceright" = 40;
 "@MMK_R_KO_eight" = -10;
 "@MMK_R_KO_four" = -30;
+"@MMK_R_KO_parenright" = 70;
 "@MMK_R_KO_seven" = 20;
 "@MMK_R_KO_six" = -10;
 "@MMK_R_KO_zero" = -10;
@@ -145490,8 +145995,17 @@ peseta = -10;
 "@MMK_R_KO_ze-cy" = -30;
 };
 "@MMK_L_KO_section" = {
+"@MMK_R_KO_asterisk" = -80;
+"@MMK_R_KO_backslash" = -50;
+"@MMK_R_KO_colon" = -20;
+"@MMK_R_KO_exclam" = -20;
+"@MMK_R_KO_guillemetleft" = -20;
 "@MMK_R_KO_one" = -20;
+"@MMK_R_KO_period" = -40;
+"@MMK_R_KO_quotedblleft" = -30;
 "@MMK_R_KO_seven" = -20;
+"@MMK_R_KO_slash" = -40;
+bullet = -10;
 };
 "@MMK_L_KO_seven" = {
 "@MMK_R_KO_ampersand" = -30;
@@ -145588,23 +146102,32 @@ paragraph = -100;
 "@MMK_R_KO_X.ss01" = -50;
 "@MMK_R_KO_Y.ss01" = -40;
 "@MMK_R_KO_a" = -150;
+"@MMK_R_KO_ampersand" = -70;
+"@MMK_R_KO_at" = -100;
 "@MMK_R_KO_be-cy" = -50;
+"@MMK_R_KO_braceright" = 40;
 "@MMK_R_KO_che-cy" = -110;
 "@MMK_R_KO_che-cy.ss03" = -130;
 "@MMK_R_KO_cheabkhasian-cy" = -150;
+"@MMK_R_KO_colon" = -140;
 "@MMK_R_KO_dje-cy" = -70;
 "@MMK_R_KO_eight" = -130;
 "@MMK_R_KO_el-cy" = -170;
 "@MMK_R_KO_ereversed-cy" = -150;
+"@MMK_R_KO_exclam" = -50;
+"@MMK_R_KO_exclamdown" = -100;
 "@MMK_R_KO_f" = -110;
 "@MMK_R_KO_five" = -130;
 "@MMK_R_KO_four" = -160;
 "@MMK_R_KO_ge-cy" = -110;
 "@MMK_R_KO_germandbls" = -120;
 "@MMK_R_KO_gestroke-cy" = -110;
+"@MMK_R_KO_guillemetleft" = -80;
+"@MMK_R_KO_guillemetright" = -80;
 "@MMK_R_KO_h" = -60;
 "@MMK_R_KO_hardsign-cy" = -110;
 "@MMK_R_KO_hbar" = -40;
+"@MMK_R_KO_hyphen" = -100;
 "@MMK_R_KO_i" = -50;
 "@MMK_R_KO_j" = -110;
 "@MMK_R_KO_js" = -90;
@@ -145618,10 +146141,13 @@ paragraph = -100;
 "@MMK_R_KO_one" = -120;
 "@MMK_R_KO_p" = -110;
 "@MMK_R_KO_palochka-cy" = -60;
+"@MMK_R_KO_period" = -140;
 "@MMK_R_KO_ps" = -110;
+"@MMK_R_KO_questiondown" = -120;
 "@MMK_R_KO_reversedze-cy" = -150;
 "@MMK_R_KO_s" = -150;
 "@MMK_R_KO_schwa" = -150;
+"@MMK_R_KO_section" = -70;
 "@MMK_R_KO_seven" = -90;
 "@MMK_R_KO_six" = -140;
 "@MMK_R_KO_slash" = -240;
@@ -145643,6 +146169,7 @@ paragraph = -100;
 "@MMK_R_KO_ze-cy" = -110;
 "@MMK_R_KO_zedescender-cy" = -100;
 "@MMK_R_KO_zero" = -130;
+bullet = -100;
 "enlefthook-cy.fina" = -140;
 };
 "@MMK_L_KO_softsign-cy" = {
@@ -145662,10 +146189,15 @@ paragraph = -100;
 "@MMK_R_KO_ze-cy" = -90;
 };
 "@MMK_L_KO_sterling" = {
+"@MMK_R_KO_asterisk" = -60;
+"@MMK_R_KO_braceright" = 40;
 "@MMK_R_KO_eight" = -20;
+"@MMK_R_KO_exclam" = 20;
 "@MMK_R_KO_five" = -20;
 "@MMK_R_KO_four" = -40;
+"@MMK_R_KO_hyphen" = -20;
 "@MMK_R_KO_one" = -30;
+"@MMK_R_KO_parenright" = 70;
 "@MMK_R_KO_seven" = -10;
 "@MMK_R_KO_six" = -10;
 "@MMK_R_KO_three" = -20;
@@ -145697,6 +146229,8 @@ bullet = 20;
 "@MMK_R_KO_trademark" = 180;
 };
 "@MMK_L_KO_tenge" = {
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_period" = -70;
 "@MMK_R_KO_seven" = 20;
 };
 "@MMK_L_KO_three" = {
@@ -145731,6 +146265,8 @@ paragraph = -100;
 "@MMK_R_KO_H" = 60;
 "@MMK_R_KO_T" = 30;
 "@MMK_R_KO_T.ss01" = 20;
+"@MMK_R_KO_exclam" = -80;
+"@MMK_R_KO_period" = -70;
 };
 "@MMK_L_KO_tse-cy" = {
 "@MMK_R_KO_cheabkhasian-cy" = -50;
@@ -145759,8 +146295,11 @@ paragraph = -100;
 "@MMK_R_KO_ze-cy" = -65;
 };
 "@MMK_L_KO_tugrik" = {
+"@MMK_R_KO_asterisk" = -70;
 "@MMK_R_KO_eight" = -10;
+"@MMK_R_KO_exclamdown" = -10;
 "@MMK_R_KO_four" = -20;
+"@MMK_R_KO_period" = -70;
 "@MMK_R_KO_seven" = 20;
 "@MMK_R_KO_six" = -10;
 "@MMK_R_KO_two" = -20;
@@ -145852,21 +146391,16 @@ paragraph = -100;
 "@MMK_R_KO_zedescender-cy" = -10;
 };
 "@MMK_L_KO_won" = {
+"@MMK_R_KO_asterisk" = -70;
 "@MMK_R_KO_four" = -30;
 "@MMK_R_KO_one" = 10;
+"@MMK_R_KO_period" = -40;
 "@MMK_R_KO_seven" = 20;
 };
 "@MMK_L_KO_x" = {
 "@MMK_R_KO_cheabkhasian-cy" = -50;
 "@MMK_R_KO_t.ss01" = 10;
 "@MMK_R_KO_yat-cy" = 10;
-};
-"@MMK_L_KO_x.fina" = {
-"@MMK_R_KO_asterisk" = -80;
-"@MMK_R_KO_colon" = 10;
-"@MMK_R_KO_kabashkir-cy" = -20;
-"@MMK_R_KO_z.ss01" = -25;
-"@MMK_R_KO_ze-cy" = -30;
 };
 "@MMK_L_KO_ya-cy.fina" = {
 "@MMK_R_KO_asterisk" = -60;
@@ -145876,8 +146410,10 @@ paragraph = -100;
 "@MMK_R_KO_ze-cy" = -50;
 };
 "@MMK_L_KO_yen" = {
+"@MMK_R_KO_asterisk" = -60;
 "@MMK_R_KO_four" = -20;
 "@MMK_R_KO_one" = 20;
+"@MMK_R_KO_period" = -20;
 "@MMK_R_KO_seven" = 30;
 "@MMK_R_KO_six" = -10;
 "@MMK_R_KO_two" = -10;
@@ -146029,33 +146565,6 @@ paragraph = -100;
 "@MMK_R_KO_period" = -30;
 "@MMK_R_KO_questiondown" = 20;
 };
-"@MMK_L_Shhadescender-cy.ss01" = {
-"@MMK_R_KO_Be-cy.ss01" = -25;
-"@MMK_R_KO_Che-cy" = -80;
-"@MMK_R_KO_Cheabkhasian-cy" = -90;
-"@MMK_R_KO_D" = -20;
-"@MMK_R_KO_E.ss01" = -10;
-"@MMK_R_KO_Ef-cy.ss01" = -20;
-"@MMK_R_KO_El-cy.ss01" = 30;
-"@MMK_R_KO_Ereversed-cy" = -30;
-"@MMK_R_KO_Hardsign-cy" = -100;
-"@MMK_R_KO_J.ss01" = -50;
-"@MMK_R_KO_Kabashkir-cy.ss01" = -100;
-"@MMK_R_KO_O" = -30;
-"@MMK_R_KO_P.ss01" = -10;
-"@MMK_R_KO_Pe-cy.ss01" = -20;
-"@MMK_R_KO_Schwa-cy" = -50;
-"@MMK_R_KO_T.ss01" = -100;
-"@MMK_R_KO_Ustraight-cy" = -100;
-"@MMK_R_KO_V.ss01" = -60;
-"@MMK_R_KO_X.ss01" = 60;
-"@MMK_R_KO_Y.ss01" = -30;
-"@MMK_R_KO_Yat-cy" = -60;
-"@MMK_R_KO_Yeru-cy" = -30;
-"@MMK_R_KO_Yusbig-cy.ss01" = 10;
-"@MMK_R_KO_Zhe-cy.ss01" = 40;
-"Reversedze-cy.ss01" = -30;
-};
 "Hastroke-cy.ss01" = {
 "@MMK_R_KO_A" = -10;
 "@MMK_R_KO_Che-cy" = -20;
@@ -146133,6 +146642,16 @@ Lcaron.ss01 = {
 "Shhadescender-cy.ss01" = {
 "@MMK_R_KO_A" = -30;
 };
+bar = {
+"@MMK_R_KO_colon" = -30;
+"@MMK_R_KO_hyphen" = -20;
+"@MMK_R_KO_period" = -40;
+};
+brokenbar = {
+"@MMK_R_KO_colon" = -30;
+"@MMK_R_KO_hyphen" = -20;
+"@MMK_R_KO_period" = -40;
+};
 bullet = {
 "@MMK_R_KO_Bhook" = -80;
 "@MMK_R_KO_E" = 40;
@@ -146149,16 +146668,28 @@ bullet = {
 "@MMK_R_KO_V" = -20;
 "@MMK_R_KO_X.ss01" = 30;
 "@MMK_R_KO_Y" = -100;
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_backslash" = -50;
+"@MMK_R_KO_colon" = -20;
+"@MMK_R_KO_copyright" = -70;
+"@MMK_R_KO_dagger" = -70;
+"@MMK_R_KO_daggerdbl" = -30;
+"@MMK_R_KO_degree" = -70;
 "@MMK_R_KO_el-cy" = 10;
 "@MMK_R_KO_f" = -30;
+"@MMK_R_KO_guillemetleft" = 20;
 "@MMK_R_KO_hardsign-cy" = -10;
 "@MMK_R_KO_l" = -20;
 "@MMK_R_KO_one" = -40;
+"@MMK_R_KO_percent" = -70;
+"@MMK_R_KO_questiondown" = -50;
+"@MMK_R_KO_quotedblleft" = -70;
 "@MMK_R_KO_seven" = -40;
 "@MMK_R_KO_t" = 10;
 "@MMK_R_KO_two" = -10;
 "@MMK_R_KO_z.ss01" = -20;
 "@MMK_R_KO_ze-cy" = -20;
+paragraph = -90;
 };
 "cheverticalstroke-cy.fina" = {
 "@MMK_R_KO_ampersand" = 20;
@@ -146171,34 +146702,58 @@ bullet = {
 "@MMK_R_KO_z.ss01" = -15;
 };
 dong = {
+"@MMK_R_KO_braceright" = 40;
 "@MMK_R_KO_four" = -10;
+"@MMK_R_KO_parenright" = 60;
 "@MMK_R_KO_seven" = 30;
 "@MMK_R_KO_zero" = -20;
 };
 franc = {
+"@MMK_R_KO_colon" = -10;
 "@MMK_R_KO_eight" = -10;
+"@MMK_R_KO_exclamdown" = -20;
 "@MMK_R_KO_five" = 20;
 "@MMK_R_KO_four" = -50;
+"@MMK_R_KO_hyphen" = -20;
 "@MMK_R_KO_one" = 30;
+"@MMK_R_KO_period" = -70;
 "@MMK_R_KO_seven" = 40;
 "@MMK_R_KO_six" = -40;
 "@MMK_R_KO_three" = -20;
 "@MMK_R_KO_two" = -20;
 "@MMK_R_KO_zero" = -30;
+bullet = -20;
 };
 kip = {
+"@MMK_R_KO_asterisk" = -50;
+"@MMK_R_KO_braceright" = 70;
+"@MMK_R_KO_colon" = 20;
+"@MMK_R_KO_exclam" = 30;
+"@MMK_R_KO_exclamdown" = 10;
 "@MMK_R_KO_four" = -20;
 "@MMK_R_KO_one" = -20;
+"@MMK_R_KO_parenright" = 100;
+"@MMK_R_KO_period" = 30;
 "@MMK_R_KO_seven" = -20;
 "@MMK_R_KO_two" = 20;
 };
 manat = {
+"@MMK_R_KO_asterisk" = -70;
+"@MMK_R_KO_exclam" = 10;
+"@MMK_R_KO_exclamdown" = 10;
 "@MMK_R_KO_one" = -40;
+"@MMK_R_KO_parenright" = 60;
 "@MMK_R_KO_seven" = -40;
 };
+paragraph = {
+"@MMK_R_KO_asterisk" = -40;
+};
 peseta = {
+"@MMK_R_KO_asterisk" = -90;
+"@MMK_R_KO_exclam" = -10;
 "@MMK_R_KO_four" = -20;
 "@MMK_R_KO_one" = -20;
+"@MMK_R_KO_period" = -70;
 "@MMK_R_KO_seven" = -40;
 "@MMK_R_KO_two" = -20;
 };
